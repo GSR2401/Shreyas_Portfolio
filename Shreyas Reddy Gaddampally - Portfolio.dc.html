@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Shreyas Reddy Gaddampally — AI &amp; Distributed Systems Engineer</title>
+<meta name="description" content="Portfolio of Shreyas Reddy Gaddampally, building reliable AI, backend, and distributed systems.">
+<meta property="og:title" content="Shreyas Reddy Gaddampally — AI &amp; Distributed Systems">
+<meta property="og:description" content="Software engineer building reliable AI infrastructure, backend services, retrieval systems, and fault-tolerant distributed software.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0C0C'/%3E%3Cpath d='M14 18 L32 30 L50 18 M14 46 L32 30 L50 46' stroke='%238EA7FF' stroke-width='1.6' fill='none' opacity='.55'/%3E%3Ccircle cx='14' cy='18' r='3' fill='%2379E0C3'/%3E%3Ccircle cx='50' cy='18' r='3' fill='%238EA7FF'/%3E%3Ccircle cx='14' cy='46' r='3' fill='%238EA7FF'/%3E%3Ccircle cx='50' cy='46' r='3' fill='%2379E0C3'/%3E%3Ctext x='32' y='38' font-family='Helvetica,Arial' font-size='20' font-weight='700' fill='%23EEF6FA' text-anchor='middle'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body,#root{min-height:100%;background:#0C0C0C;font-family:"Kanit",sans-serif}
+body{overflow-x:hidden}
+::selection{background:#8EA7FF;color:#0C0C0C}
+a{color:#8EA7FF;text-decoration:none}
+a:hover{color:#79E0C3}
+:focus-visible{outline:2px solid #79E0C3;outline-offset:3px;border-radius:4px}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes riseSm{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes pulseDot{0%,100%{box-shadow:0 0 0 0 rgba(121,224,195,.5)}70%{box-shadow:0 0 0 10px rgba(121,224,195,0)}}
+@keyframes mqR{from{transform:translateX(-32%)}to{transform:translateX(0)}}
+@keyframes mqL{from{transform:translateX(0)}to{transform:translateX(-32%)}}
+@keyframes wipe{from{background-position:120% 0}to{background-position:0 0}}
+@keyframes stack{to{transform:perspective(1600px) rotateX(6deg) scale(.9);filter:brightness(.45)}}
+@keyframes dashFlow{to{stroke-dashoffset:-240}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes barUp{from{transform:scaleY(.12)}to{transform:scaleY(1)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.22}}
+@keyframes scanline{0%{transform:translateY(0)}100%{transform:translateY(240px)}}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.2);opacity:0}}
+@keyframes traceIn{from{stroke-dashoffset:600}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-name:none !important;transition-duration:.01ms !important}}
+</style>
+</helmet>
+
+<div id="top" data-screen-label="Portfolio" style="background:#0C0C0C;overflow-x:clip;width:100%;color:#D7E2EA;font-family:'Kanit',sans-serif">
+
+<nav aria-label="Primary" style="position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px clamp(20px,5vw,40px);background:rgba(12,12,12,.74);backdrop-filter:blur(16px);border-bottom:1px solid rgba(215,226,234,.09);animation:fadeDown .7s cubic-bezier(.25,.1,.25,1) both">
+<a href="#top" aria-label="Shreyas Reddy Gaddampally, back to top" style="display:flex;align-items:center;gap:10px;color:#D7E2EA;font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(.6rem,1vw,.78rem);white-space:nowrap">
+<span style="width:28px;height:28px;border-radius:9px;border:1px solid rgba(215,226,234,.24);display:grid;place-items:center;font-size:.62rem;letter-spacing:.02em;background:#121416">SR</span>
+<span style="opacity:.9">Shreyas Reddy</span>
+</a>
+<div style="display:flex;align-items:center;gap:clamp(13px,2.3vw,34px)">
+<a href="#about" style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.62rem,.95vw,1.05rem);transition:opacity .2s" style-hover="opacity:.7">About</a>
+<a href="#experience" style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.62rem,.95vw,1.05rem);transition:opacity .2s" style-hover="opacity:.7">Experience</a>
+<a href="#projects" style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.62rem,.95vw,1.05rem);transition:opacity .2s" style-hover="opacity:.7">Projects</a>
+<a href="#skills" style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.62rem,.95vw,1.05rem);transition:opacity .2s" style-hover="opacity:.7">Skills</a>
+<a href="#contact" style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(.62rem,.95vw,1.05rem);transition:opacity .2s" style-hover="opacity:.7">Contact</a>
+</div>
+</nav>
+
+<header style="min-height:calc(100svh - 58px);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow-x:clip;padding:clamp(28px,5vw,54px) clamp(20px,5vw,40px) clamp(20px,3vw,32px)">
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(900px 520px at 72% 28%,rgba(142,167,255,.13),transparent 65%),radial-gradient(700px 460px at 12% 78%,rgba(121,224,195,.08),transparent 62%)"></div>
+
+<div style="position:relative;z-index:2;width:min(1440px,100%);margin:0 auto;display:flex;flex-direction:column;gap:clamp(22px,3.4vw,40px)">
+<p style="text-transform:uppercase;letter-spacing:.24em;color:{{ accent }};font-weight:500;font-size:clamp(.62rem,.95vw,.88rem);animation:riseSm .8s cubic-bezier(.25,.1,.25,1) both;animation-delay:.04s">Software Engineer · AI Infrastructure · Distributed Systems</p>
+
+<h1 style="margin:0;letter-spacing:-.055em;text-transform:uppercase;font-weight:900">
+<span style="display:block;overflow:hidden;font-size:clamp(3.5rem,13.4vw,13.5rem);line-height:1.05;margin-bottom:-.25em"><span style="display:block;animation:lineUp .95s cubic-bezier(.25,.1,.25,1) both;animation-delay:.1s;background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent">Shreyas</span></span>
+<span style="display:block;overflow:hidden;font-size:clamp(3.5rem,13.4vw,13.5rem);line-height:1.05;margin-bottom:-.2em"><span style="display:block;animation:lineUp .95s cubic-bezier(.25,.1,.25,1) both;animation-delay:.18s;background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent">Reddy</span></span>
+<span style="display:block;overflow:hidden;font-size:clamp(2rem,6.6vw,6.6rem);line-height:1.1;letter-spacing:-.03em"><span style="display:block;animation:lineUp .95s cubic-bezier(.25,.1,.25,1) both;animation-delay:.26s;background:linear-gradient(180deg,#5a5f68 0%,#a9bcc9 60%,#dfeaf1 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent">Gaddampally</span></span>
+</h1>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:clamp(26px,4vw,60px);align-items:center">
+
+<div style="display:flex;flex-direction:column;gap:clamp(16px,2vw,22px);animation:rise .9s cubic-bezier(.25,.1,.25,1) both;animation-delay:.38s">
+<p style="color:#D7E2EA;font-weight:500;text-transform:uppercase;letter-spacing:.08em;line-height:1.12;font-size:clamp(1rem,2.2vw,2rem);max-width:620px;text-wrap:pretty">Building reliable AI and distributed systems</p>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.66;max-width:600px;font-size:clamp(.88rem,1.15vw,1.12rem);text-wrap:pretty">Software engineer and recent Master of Science in Computer Science graduate focused on reliable AI, backend, and distributed systems. I design data-intensive services, production retrieval systems, cloud infrastructure, and fault-tolerant distributed software.</p>
+
+<div style="display:flex;align-items:flex-start;gap:12px;padding:12px 16px;border:1px solid rgba(215,226,234,.16);border-radius:16px;background:rgba(18,20,22,.7);max-width:620px">
+<span aria-hidden="true" style="flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:{{ accent }};animation:pulseDot 2.6s ease-in-out infinite"></span>
+<span style="display:flex;flex-direction:column;gap:3px">
+<span style="text-transform:uppercase;letter-spacing:.2em;font-size:.6rem;color:rgba(215,226,234,.5);font-weight:600">Currently exploring</span>
+<span style="font-size:clamp(.8rem,1vw,.95rem);font-weight:300;color:rgba(215,226,234,.78);line-height:1.5">AI infrastructure, LLM inference serving, agent memory, distributed storage, and reliable distributed systems</span>
+</span>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;padding-top:2px">
+<a href="#projects" style="display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:14px 28px;border-radius:999px;color:#F2F5F7;font-weight:600;letter-spacing:.03em;font-size:clamp(.85rem,1vw,1rem);background:linear-gradient(123deg,#142541 7%,#485cc7 38%,#6557b8 70%,#157d72 100%);box-shadow:0 4px 18px rgba(72,92,199,.26),4px 4px 14px rgba(121,224,195,.14) inset;transition:transform .3s cubic-bezier(.25,.1,.25,1),box-shadow .3s" style-hover="transform:translateY(-2px);box-shadow:0 10px 28px rgba(72,92,199,.4),4px 4px 14px rgba(121,224,195,.2) inset">Explore Projects<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3v10"></path><path d="M3.5 8.5L8 13l4.5-4.5"></path></svg></a>
+<a href="#contact" style="display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:12px 26px;border-radius:999px;border:2px solid rgba(215,226,234,.26);color:#D7E2EA;font-weight:500;letter-spacing:.03em;font-size:clamp(.85rem,1vw,1rem);background:transparent;transition:border-color .3s,transform .3s,background .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px);background:rgba(121,224,195,.06)">Contact Me<svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg></a>
+</div>
+</div>
+
+<div ref="{{ magnetRef }}" style="width:min(100%,560px);margin:0 auto;will-change:transform;animation:rise .9s cubic-bezier(.25,.1,.25,1) both;animation-delay:.55s">
+<div style="position:relative;width:100%;transform:{{ heroTilt }};transform-style:preserve-3d">
+
+<div aria-hidden="true" style="position:absolute;left:-6%;right:-6%;bottom:2%;height:46%;transform:perspective(620px) rotateX(66deg);transform-origin:bottom center;background-image:linear-gradient(rgba(142,167,255,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(142,167,255,.16) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 50% 100%,#000,transparent 72%);mask-image:radial-gradient(ellipse 60% 70% at 50% 100%,#000,transparent 72%)"></div>
+
+<svg viewBox="0 0 600 500" width="100%" style="display:block;position:relative;overflow:visible" role="img" aria-label="Animated diagram of a distributed AI system: a coordinator node replicating to five replicas and a vector store, with requests in flight.">
+<defs>
+<linearGradient id="hEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8EA7FF" stop-opacity=".65"></stop><stop offset="100%" stop-color="#79E0C3" stop-opacity=".3"></stop></linearGradient>
+<radialGradient id="hCore"><stop offset="0%" stop-color="#8EA7FF" stop-opacity=".55"></stop><stop offset="100%" stop-color="#8EA7FF" stop-opacity="0"></stop></radialGradient>
+<radialGradient id="hHalo"><stop offset="0%" stop-color="#79E0C3" stop-opacity=".3"></stop><stop offset="100%" stop-color="#79E0C3" stop-opacity="0"></stop></radialGradient>
+</defs>
+
+<circle cx="300" cy="212" r="150" fill="url(#hCore)"></circle>
+
+<g fill="none" stroke="url(#hEdge)" stroke-width="1.4" stroke-linecap="round">
+<path d="M300 190 C 258 158, 200 140, 146 118" stroke-dasharray="4 7" style="animation:dashFlow 9s linear infinite"></path>
+<path d="M300 190 C 342 158, 400 140, 454 118" stroke-dasharray="4 7" style="animation:dashFlow 11s linear infinite"></path>
+<path d="M300 226 C 246 250, 168 258, 102 272" stroke-dasharray="4 7" style="animation:dashFlow 10s linear infinite"></path>
+<path d="M300 226 C 354 250, 432 258, 498 272" stroke-dasharray="4 7" style="animation:dashFlow 12s linear infinite"></path>
+<path d="M300 240 C 300 288, 300 306, 300 340" stroke-dasharray="4 7" style="animation:dashFlow 8s linear infinite"></path>
+<path d="M300 168 C 300 130, 300 110, 300 76" stroke-dasharray="4 7" style="animation:dashFlow 7s linear infinite"></path>
+<path d="M146 118 C 118 168, 100 214, 102 272" stroke-opacity=".4"></path>
+<path d="M454 118 C 482 168, 500 214, 498 272" stroke-opacity=".4"></path>
+<path d="M102 272 C 150 330, 220 348, 288 344" stroke-opacity=".4"></path>
+<path d="M498 272 C 450 330, 380 348, 312 344" stroke-opacity=".4"></path>
+<path d="M300 358 C 254 396, 190 404, 148 412" stroke-opacity=".55" stroke-dasharray="3 6" style="animation:dashFlow 9s linear infinite"></path>
+<path d="M300 358 C 346 396, 410 404, 452 412" stroke-opacity=".55" stroke-dasharray="3 6" style="animation:dashFlow 9.6s linear infinite"></path>
+</g>
+
+<circle r="4" fill="#79E0C3"><animateMotion dur="4.4s" repeatCount="indefinite" path="M300 190 C 258 158, 200 140, 146 118"></animateMotion></circle>
+<circle r="4" fill="#8EA7FF"><animateMotion dur="5.2s" begin="0.6s" repeatCount="indefinite" path="M300 190 C 342 158, 400 140, 454 118"></animateMotion></circle>
+<circle r="4" fill="#8EA7FF"><animateMotion dur="4.9s" begin="1.2s" repeatCount="indefinite" path="M300 226 C 246 250, 168 258, 102 272"></animateMotion></circle>
+<circle r="4" fill="#79E0C3"><animateMotion dur="5.6s" begin="0.3s" repeatCount="indefinite" path="M300 226 C 354 250, 432 258, 498 272"></animateMotion></circle>
+<circle r="4.4" fill="#D997FF"><animateMotion dur="3.6s" repeatCount="indefinite" path="M300 76 C 300 110, 300 130, 300 168"></animateMotion></circle>
+<circle r="3.6" fill="#79E0C3"><animateMotion dur="4.2s" begin="0.9s" repeatCount="indefinite" path="M300 240 C 300 288, 300 306, 300 340"></animateMotion></circle>
+
+<g>
+<circle cx="300" cy="204" r="60" fill="url(#hHalo)"></circle>
+<circle cx="300" cy="204" r="40" fill="#0F1114" stroke="rgba(142,167,255,.55)" stroke-width="1.2"></circle>
+<circle cx="300" cy="204" r="40" fill="none" stroke="#8EA7FF" stroke-width="1.6" stroke-dasharray="40 210" stroke-linecap="round" style="transform-origin:300px 204px;animation:spinSlow 9s linear infinite"></circle>
+<circle cx="300" cy="204" r="7" fill="#8EA7FF"></circle>
+<text x="300" y="182" text-anchor="middle" fill="rgba(215,226,234,.72)" font-size="9.5" letter-spacing="2.4" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">PRIMARY</text>
+<text x="300" y="232" text-anchor="middle" fill="rgba(215,226,234,.5)" font-size="8.5" letter-spacing="1.8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">TERM 42</text>
+</g>
+
+<g stroke="rgba(215,226,234,.3)" stroke-width="1.1" fill="#121416">
+<circle cx="146" cy="118" r="19"></circle>
+<circle cx="454" cy="118" r="19"></circle>
+<circle cx="102" cy="272" r="19"></circle>
+<circle cx="498" cy="272" r="19"></circle>
+<circle cx="300" cy="76" r="15" stroke="rgba(217,151,255,.5)"></circle>
+</g>
+<g fill="rgba(215,226,234,.62)" font-size="8" letter-spacing="1.4" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+<text x="146" y="121">R1</text><text x="454" y="121">R2</text><text x="102" y="275">R3</text><text x="498" y="275">R4</text><text x="300" y="79">API</text>
+<text x="146" y="150">FOLLOWER</text><text x="454" y="150">FOLLOWER</text><text x="102" y="304">FOLLOWER</text><text x="498" y="304">FOLLOWER</text>
+</g>
+<circle cx="146" cy="118" r="19" fill="none" stroke="#79E0C3" stroke-width="1" style="transform-origin:146px 118px;animation:ping 3.4s ease-out infinite"></circle>
+<circle cx="498" cy="272" r="19" fill="none" stroke="#8EA7FF" stroke-width="1" style="transform-origin:498px 272px;animation:ping 3.4s ease-out 1.7s infinite"></circle>
+
+<g>
+<circle cx="300" cy="349" r="22" fill="#0F1114" stroke="rgba(121,224,195,.5)" stroke-width="1.2"></circle>
+<text x="300" y="352" text-anchor="middle" fill="rgba(121,224,195,.85)" font-size="8" letter-spacing="1.2" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">R5</text>
+</g>
+
+<g>
+<rect x="60" y="386" width="176" height="86" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.16)"></rect>
+<text x="74" y="406" fill="rgba(215,226,234,.5)" font-size="8" letter-spacing="1.8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">VECTOR STORE</text>
+<g fill="#8EA7FF">
+<circle cx="92" cy="428" r="2.6" opacity=".9"></circle><circle cx="106" cy="440" r="2.2" opacity=".7"></circle><circle cx="118" cy="424" r="3" opacity=".85"></circle><circle cx="130" cy="444" r="2.4" opacity=".6"></circle><circle cx="99" cy="452" r="2" opacity=".5"></circle><circle cx="124" cy="456" r="2.2" opacity=".7"></circle>
+</g>
+<g fill="#79E0C3">
+<circle cx="164" cy="432" r="2.6" opacity=".85"></circle><circle cx="178" cy="446" r="2.2" opacity=".65"></circle><circle cx="192" cy="426" r="3" opacity=".8"></circle><circle cx="204" cy="444" r="2.4" opacity=".6"></circle><circle cx="176" cy="458" r="2" opacity=".5"></circle><circle cx="200" cy="458" r="2.2" opacity=".7"></circle>
+</g>
+<text x="74" y="466" fill="rgba(215,226,234,.34)" font-size="7.5" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">512-D · COSINE</text>
+</g>
+
+<g>
+<rect x="364" y="386" width="176" height="86" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.16)"></rect>
+<text x="378" y="406" fill="rgba(215,226,234,.5)" font-size="8" letter-spacing="1.8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">REPLICATED LOG</text>
+<g fill="#79E0C3">
+<rect x="378" y="418" width="26" height="9" rx="2" opacity=".9" style="animation:blink 4s ease-in-out infinite"></rect>
+<rect x="408" y="418" width="26" height="9" rx="2" opacity=".8" style="animation:blink 4s ease-in-out .5s infinite"></rect>
+<rect x="438" y="418" width="26" height="9" rx="2" opacity=".65" style="animation:blink 4s ease-in-out 1s infinite"></rect>
+<rect x="468" y="418" width="26" height="9" rx="2" opacity=".45" style="animation:blink 4s ease-in-out 1.5s infinite"></rect>
+<rect x="498" y="418" width="26" height="9" rx="2" opacity=".28" style="animation:blink 4s ease-in-out 2s infinite"></rect>
+</g>
+<g fill="rgba(142,167,255,.55)">
+<rect x="378" y="434" width="26" height="9" rx="2"></rect><rect x="408" y="434" width="26" height="9" rx="2"></rect><rect x="438" y="434" width="26" height="9" rx="2" opacity=".6"></rect><rect x="468" y="434" width="26" height="9" rx="2" opacity=".35"></rect><rect x="498" y="434" width="26" height="9" rx="2" opacity=".2"></rect>
+</g>
+<text x="378" y="466" fill="rgba(215,226,234,.34)" font-size="7.5" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">COMMIT INDEX 1284</text>
+</g>
+<g>
+<rect x="4" y="4" width="176" height="26" rx="13" fill="rgba(12,12,12,.82)" stroke="rgba(121,224,195,.32)"></rect>
+<circle cx="22" cy="17" r="3.4" fill="#79E0C3" style="animation:blink 2.8s ease-in-out infinite"></circle>
+<text x="34" y="21" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9" letter-spacing="1.8" fill="rgba(121,224,195,.9)">CONSENSUS HEALTHY</text>
+<rect x="466" y="4" width="130" height="26" rx="13" fill="rgba(12,12,12,.82)" stroke="rgba(215,226,234,.18)"></rect>
+<text x="531" y="21" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9" letter-spacing="1.8" fill="rgba(215,226,234,.68)">P95 750 MS</text>
+<rect x="466" y="38" width="130" height="26" rx="13" fill="rgba(12,12,12,.82)" stroke="rgba(142,167,255,.3)"></rect>
+<text x="531" y="55" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9" letter-spacing="1.8" fill="rgba(142,167,255,.85)">REPLICAS 5/5</text>
+</g>
+</svg>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<div style="position:relative;z-index:2;width:min(1440px,100%);margin:clamp(26px,3vw,40px) auto 0;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px;padding-top:18px;border-top:1px solid rgba(215,226,234,.12);animation:riseSm .8s cubic-bezier(.25,.1,.25,1) both;animation-delay:.7s">
+<p style="text-transform:uppercase;letter-spacing:.2em;font-size:clamp(.58rem,.8vw,.72rem);line-height:1.8;color:rgba(215,226,234,.44);font-weight:400">Sunnyvale, California<br>United States</p>
+<sc-if value="{{ showHeroMetrics }}" hint-placeholder-val="{{ true }}">
+<div style="display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px)">
+<div style="display:flex;flex-direction:column;gap:2px;min-width:96px">
+<span style="font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:800;letter-spacing:-.03em;color:#D7E2EA;line-height:1">60%</span>
+<span style="font-size:clamp(.6rem,.8vw,.74rem);color:rgba(215,226,234,.55);font-weight:400">Retrieval cost reduction</span>
+<span style="font-size:.56rem;text-transform:uppercase;letter-spacing:.16em;color:rgba(215,226,234,.32);font-family:ui-monospace,SFMono-Regular,Menlo,monospace">EchoStar</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:2px;min-width:96px">
+<span style="font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:800;letter-spacing:-.03em;color:#D7E2EA;line-height:1">3×</span>
+<span style="font-size:clamp(.6rem,.8vw,.74rem);color:rgba(215,226,234,.55);font-weight:400">Analytics throughput</span>
+<span style="font-size:.56rem;text-transform:uppercase;letter-spacing:.16em;color:rgba(215,226,234,.32);font-family:ui-monospace,SFMono-Regular,Menlo,monospace">PoliTech Labs</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:2px;min-width:96px">
+<span style="font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:800;letter-spacing:-.03em;color:#D7E2EA;line-height:1">99.9%</span>
+<span style="font-size:clamp(.6rem,.8vw,.74rem);color:rgba(215,226,234,.55);font-weight:400">Observed uptime</span>
+<span style="font-size:.56rem;text-transform:uppercase;letter-spacing:.16em;color:rgba(215,226,234,.32);font-family:ui-monospace,SFMono-Regular,Menlo,monospace">EchoStar</span>
+</div>
+</div>
+</sc-if>
+</div>
+</header>
+
+<section aria-label="Systems and technologies" style="background:#0C0C0C;padding:clamp(70px,10vw,150px) 0 clamp(40px,5vw,60px);view-timeline-name:--mq;view-timeline-axis:block;overflow:hidden">
+<div style="display:flex;flex-direction:column;gap:12px;perspective:1400px">
+<div style="display:flex;gap:12px;width:max-content;will-change:transform;animation:mqR linear both;animation-timeline:--mq;animation-range:cover 0% cover 100%">
+<sc-for list="{{ mq1 }}" as="t" hint-placeholder-count="6">
+<div style="position:relative;min-width:clamp(238px,26vw,390px);height:clamp(160px,20vw,240px);border-radius:26px;border:1px solid rgba(255,255,255,.1);overflow:hidden;background:linear-gradient(155deg,#15181c 0%,#0e1013 60%,#0b0d0f 100%);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(14px,1.6vw,22px);transition:transform .5s cubic-bezier(.25,.1,.25,1),border-color .5s" style-hover="transform:translateY(-6px) rotateX(4deg);border-color:rgba(142,167,255,.4)">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.05) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 88%);mask-image:linear-gradient(180deg,#000,transparent 88%)"></div>
+<div style="position:relative;display:flex;align-items:center;justify-content:space-between">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.18em;color:rgba(215,226,234,.34)">{{ t.i }}</span>
+<span style="width:6px;height:6px;border-radius:50%;background:{{ t.c }};opacity:.85"></span>
+</div>
+<div style="position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:12px">
+<span style="font-size:clamp(.95rem,1.5vw,1.35rem);font-weight:600;letter-spacing:-.01em;line-height:1.14;color:#D7E2EA;max-width:64%;text-wrap:balance">{{ t.n }}</span>
+<svg viewBox="0 0 90 60" width="90" height="60" fill="none" style="flex:none;opacity:.85">
+<sc-if value="{{ t.dots }}" hint-placeholder-val="{{ true }}">
+<g fill="{{ t.c }}"><circle cx="14" cy="42" r="3" opacity=".9"></circle><circle cx="30" cy="26" r="2.4" opacity=".7"></circle><circle cx="44" cy="44" r="3.4" opacity=".85"></circle><circle cx="58" cy="20" r="2.2" opacity=".55"></circle><circle cx="70" cy="36" r="3" opacity=".75"></circle><circle cx="80" cy="14" r="2" opacity=".45"></circle></g>
+<g stroke="{{ t.c }}" stroke-width=".8" opacity=".35"><path d="M14 42 L30 26 L44 44 L70 36 L80 14"></path></g>
+</sc-if>
+<sc-if value="{{ t.bars }}" hint-placeholder-val="{{ true }}">
+<g fill="{{ t.c }}" opacity=".8"><rect x="10" y="34" width="9" height="20" rx="2" style="transform-origin:bottom;animation:barUp 2.6s ease-in-out infinite alternate"></rect><rect x="24" y="22" width="9" height="32" rx="2" style="transform-origin:bottom;animation:barUp 2.6s ease-in-out .3s infinite alternate"></rect><rect x="38" y="40" width="9" height="14" rx="2" style="transform-origin:bottom;animation:barUp 2.6s ease-in-out .6s infinite alternate"></rect><rect x="52" y="16" width="9" height="38" rx="2" style="transform-origin:bottom;animation:barUp 2.6s ease-in-out .9s infinite alternate"></rect><rect x="66" y="30" width="9" height="24" rx="2" style="transform-origin:bottom;animation:barUp 2.6s ease-in-out 1.2s infinite alternate"></rect></g>
+</sc-if>
+<sc-if value="{{ t.ring }}" hint-placeholder-val="{{ true }}">
+<g><circle cx="45" cy="30" r="22" stroke="rgba(215,226,234,.16)" stroke-width="1"></circle><circle cx="45" cy="30" r="22" stroke="{{ t.c }}" stroke-width="1.6" stroke-dasharray="34 110" stroke-linecap="round" style="transform-origin:45px 30px;animation:spinSlow 7s linear infinite"></circle><circle cx="45" cy="30" r="10" stroke="rgba(215,226,234,.2)" stroke-width="1"></circle><circle cx="45" cy="30" r="3" fill="{{ t.c }}"></circle></g>
+</sc-if>
+<sc-if value="{{ t.flow }}" hint-placeholder-val="{{ true }}">
+<g><path d="M8 46 C 30 46, 30 14, 52 14 L 82 14" stroke="{{ t.c }}" stroke-width="1.4" stroke-dasharray="4 6" style="animation:dashFlow 8s linear infinite"></path><path d="M8 46 L 82 46" stroke="rgba(215,226,234,.18)" stroke-width="1.2"></path><circle cx="8" cy="46" r="3" fill="{{ t.c }}"></circle><circle cx="82" cy="14" r="3" fill="{{ t.c }}"></circle><circle cx="82" cy="46" r="2.4" fill="rgba(215,226,234,.35)"></circle></g>
+</sc-if>
+</svg>
+</div>
+</div>
+</sc-for>
+</div>
+<div style="display:flex;gap:12px;width:max-content;will-change:transform;animation:mqL linear both;animation-timeline:--mq;animation-range:cover 0% cover 100%">
+<sc-for list="{{ mq2 }}" as="t" hint-placeholder-count="6">
+<div style="position:relative;min-width:clamp(238px,26vw,390px);height:clamp(160px,20vw,240px);border-radius:26px;border:1px solid rgba(255,255,255,.1);overflow:hidden;background:linear-gradient(155deg,#141719 0%,#0d0f11 60%,#0b0d0f 100%);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(14px,1.6vw,22px);transition:transform .5s cubic-bezier(.25,.1,.25,1),border-color .5s" style-hover="transform:translateY(-6px) rotateX(4deg);border-color:rgba(121,224,195,.4)">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.05) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 88%);mask-image:linear-gradient(180deg,#000,transparent 88%)"></div>
+<div style="position:relative;display:flex;align-items:center;justify-content:space-between">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.18em;color:rgba(215,226,234,.34)">{{ t.i }}</span>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.54rem;letter-spacing:.16em;color:rgba(215,226,234,.3)">PROTOCOL</span>
+</div>
+<div style="position:relative;display:flex;align-items:flex-end;justify-content:space-between;gap:12px">
+<span style="font-size:clamp(.95rem,1.5vw,1.35rem);font-weight:600;letter-spacing:-.01em;line-height:1.14;color:#D7E2EA;max-width:64%;text-wrap:balance">{{ t.n }}</span>
+<svg viewBox="0 0 90 60" width="90" height="60" fill="none" style="flex:none;opacity:.85">
+<sc-if value="{{ t.dots }}" hint-placeholder-val="{{ true }}">
+<g stroke="{{ t.c }}" stroke-width=".9" opacity=".45"><path d="M45 12 L18 46"></path><path d="M45 12 L72 46"></path><path d="M18 46 L72 46"></path></g>
+<g fill="{{ t.c }}"><circle cx="45" cy="12" r="4"></circle><circle cx="18" cy="46" r="3.4" opacity=".7"></circle><circle cx="72" cy="46" r="3.4" opacity=".7"></circle></g>
+</sc-if>
+<sc-if value="{{ t.bars }}" hint-placeholder-val="{{ true }}">
+<g fill="{{ t.c }}" opacity=".75"><rect x="8" y="16" width="22" height="8" rx="2" style="animation:blink 3.2s ease-in-out infinite"></rect><rect x="34" y="16" width="22" height="8" rx="2" style="animation:blink 3.2s ease-in-out .4s infinite"></rect><rect x="60" y="16" width="22" height="8" rx="2" style="animation:blink 3.2s ease-in-out .8s infinite"></rect></g>
+<g fill="rgba(215,226,234,.25)"><rect x="8" y="30" width="22" height="8" rx="2"></rect><rect x="34" y="30" width="22" height="8" rx="2"></rect><rect x="60" y="30" width="22" height="8" rx="2"></rect><rect x="8" y="44" width="22" height="8" rx="2"></rect><rect x="34" y="44" width="22" height="8" rx="2"></rect><rect x="60" y="44" width="22" height="8" rx="2"></rect></g>
+</sc-if>
+<sc-if value="{{ t.ring }}" hint-placeholder-val="{{ true }}">
+<g><circle cx="45" cy="30" r="24" stroke="rgba(215,226,234,.14)" stroke-width="1"></circle><g fill="{{ t.c }}"><circle cx="45" cy="6" r="3.2"></circle><circle cx="68" cy="22" r="3.2" opacity=".8"></circle><circle cx="59" cy="50" r="3.2" opacity=".6"></circle><circle cx="31" cy="50" r="3.2" opacity=".45"></circle><circle cx="22" cy="22" r="3.2" opacity=".7"></circle></g><circle cx="45" cy="30" r="24" stroke="{{ t.c }}" stroke-width="1.4" stroke-dasharray="20 130" stroke-linecap="round" style="transform-origin:45px 30px;animation:spinSlow 6s linear infinite"></circle></g>
+</sc-if>
+<sc-if value="{{ t.flow }}" hint-placeholder-val="{{ true }}">
+<g><path d="M10 14 L80 14" stroke="rgba(215,226,234,.2)" stroke-width="1"></path><path d="M10 30 L80 30" stroke="rgba(215,226,234,.2)" stroke-width="1"></path><path d="M10 46 L80 46" stroke="rgba(215,226,234,.2)" stroke-width="1"></path><circle r="3.4" fill="{{ t.c }}"><animateMotion dur="3.4s" repeatCount="indefinite" path="M10 14 L80 14"></animateMotion></circle><circle r="3.4" fill="{{ t.c }}" opacity=".7"><animateMotion dur="3.4s" begin="0.5s" repeatCount="indefinite" path="M10 30 L80 30"></animateMotion></circle><circle r="3.4" fill="{{ t.c }}" opacity=".45"><animateMotion dur="3.4s" begin="1s" repeatCount="indefinite" path="M10 46 L80 46"></animateMotion></circle></g>
+</sc-if>
+</svg>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="about" data-screen-label="About" style="scroll-margin-top:80px;min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;padding:clamp(80px,10vw,140px) clamp(20px,5vw,40px);background:#0C0C0C;overflow:hidden">
+
+<div aria-hidden="true" style="position:absolute;top:9%;left:clamp(10px,2vw,40px);width:clamp(0px,calc((100vw - 1400px) * 100),240px);overflow:hidden;opacity:.9;animation:floaty 11s ease-in-out infinite;perspective:800px">
+<div style="border:1px solid rgba(215,226,234,.14);border-radius:20px;background:rgba(18,20,22,.55);padding:14px;transform:rotateY(14deg) rotateX(-6deg)">
+<svg viewBox="0 0 200 120" width="100%" fill="none" style="display:block">
+<g fill="#8EA7FF"><circle cx="34" cy="40" r="3" opacity=".9"></circle><circle cx="52" cy="28" r="2.4" opacity=".7"></circle><circle cx="46" cy="56" r="2.8" opacity=".8"></circle><circle cx="68" cy="46" r="2.2" opacity=".55"></circle><circle cx="30" cy="64" r="2" opacity=".5"></circle></g>
+<g fill="#79E0C3"><circle cx="120" cy="36" r="3" opacity=".85"></circle><circle cx="140" cy="52" r="2.6" opacity=".65"></circle><circle cx="128" cy="66" r="2.2" opacity=".55"></circle><circle cx="152" cy="34" r="2.4" opacity=".7"></circle><circle cx="164" cy="58" r="2" opacity=".45"></circle></g>
+<g fill="#D997FF"><circle cx="92" cy="86" r="2.6" opacity=".7"></circle><circle cx="110" cy="96" r="2.2" opacity=".5"></circle><circle cx="76" cy="98" r="2" opacity=".4"></circle></g>
+<ellipse cx="46" cy="48" rx="34" ry="28" stroke="rgba(142,167,255,.25)" stroke-width="1" stroke-dasharray="3 5"></ellipse>
+<ellipse cx="138" cy="48" rx="36" ry="26" stroke="rgba(121,224,195,.25)" stroke-width="1" stroke-dasharray="3 5"></ellipse>
+</svg>
+<p style="margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.55rem;letter-spacing:.18em;color:rgba(215,226,234,.42);line-height:1.7">EMBEDDINGS<br><span style="color:rgba(142,167,255,.85)">500K+</span></p>
+</div>
+</div>
+
+<div aria-hidden="true" style="position:absolute;bottom:10%;left:clamp(10px,2vw,40px);width:clamp(0px,calc((100vw - 1400px) * 100),225px);overflow:hidden;opacity:.9;animation:floaty 13s ease-in-out 1.4s infinite;perspective:800px">
+<div style="border:1px solid rgba(215,226,234,.14);border-radius:20px;background:rgba(18,20,22,.55);padding:14px;transform:rotateY(12deg) rotateX(5deg)">
+<svg viewBox="0 0 200 90" width="100%" fill="none" style="display:block">
+<g fill="#79E0C3"><rect x="8" y="14" width="30" height="12" rx="3" style="animation:blink 4s ease-in-out infinite"></rect><rect x="44" y="14" width="30" height="12" rx="3" style="animation:blink 4s ease-in-out .4s infinite"></rect><rect x="80" y="14" width="30" height="12" rx="3" style="animation:blink 4s ease-in-out .8s infinite"></rect><rect x="116" y="14" width="30" height="12" rx="3" opacity=".55" style="animation:blink 4s ease-in-out 1.2s infinite"></rect><rect x="152" y="14" width="30" height="12" rx="3" opacity=".3"></rect></g>
+<g fill="rgba(142,167,255,.45)"><rect x="8" y="34" width="30" height="12" rx="3"></rect><rect x="44" y="34" width="30" height="12" rx="3"></rect><rect x="80" y="34" width="30" height="12" rx="3" opacity=".6"></rect><rect x="116" y="34" width="30" height="12" rx="3" opacity=".3"></rect><rect x="152" y="34" width="30" height="12" rx="3" opacity=".18"></rect></g>
+<g fill="rgba(215,226,234,.2)"><rect x="8" y="54" width="30" height="12" rx="3"></rect><rect x="44" y="54" width="30" height="12" rx="3"></rect><rect x="80" y="54" width="30" height="12" rx="3" opacity=".6"></rect><rect x="116" y="54" width="30" height="12" rx="3" opacity=".3"></rect><rect x="152" y="54" width="30" height="12" rx="3" opacity=".18"></rect></g>
+</svg>
+<p style="margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.55rem;letter-spacing:.18em;color:rgba(215,226,234,.42);line-height:1.7">RAFT LOG<br><span style="color:rgba(121,224,195,.85)">COMMITTED</span></p>
+</div>
+</div>
+
+<div aria-hidden="true" style="position:absolute;top:11%;right:clamp(10px,2vw,40px);width:clamp(0px,calc((100vw - 1400px) * 100),235px);overflow:hidden;opacity:.9;animation:floaty 12s ease-in-out .7s infinite;perspective:800px">
+<div style="border:1px solid rgba(215,226,234,.14);border-radius:20px;background:rgba(18,20,22,.55);padding:14px;transform:rotateY(-14deg) rotateX(-5deg)">
+<svg viewBox="0 0 200 80" width="100%" fill="none" style="display:block">
+<path d="M22 40 L84 40" stroke="rgba(142,167,255,.4)" stroke-width="1.2" stroke-dasharray="4 5" style="animation:dashFlow 7s linear infinite"></path>
+<path d="M116 40 L178 40" stroke="rgba(121,224,195,.4)" stroke-width="1.2" stroke-dasharray="4 5" style="animation:dashFlow 7s linear .6s infinite"></path>
+<circle cx="22" cy="40" r="12" stroke="rgba(215,226,234,.28)" stroke-width="1" fill="#121416"></circle>
+<circle cx="100" cy="40" r="14" stroke="rgba(142,167,255,.45)" stroke-width="1" fill="#121416"></circle>
+<circle cx="178" cy="40" r="12" stroke="rgba(121,224,195,.45)" stroke-width="1" fill="#121416"></circle>
+<circle cx="100" cy="40" r="20" stroke="rgba(142,167,255,.2)" stroke-width="1" stroke-dasharray="16 90" style="transform-origin:100px 40px;animation:spinSlow 8s linear infinite"></circle>
+<circle r="2.6" fill="#8EA7FF"><animateMotion dur="4s" repeatCount="indefinite" path="M22 40 L178 40"></animateMotion></circle>
+</svg>
+<p style="margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.55rem;letter-spacing:.16em;color:rgba(215,226,234,.42);line-height:1.7">QUERY → RETRIEVE<br>→ <span style="color:rgba(142,167,255,.85)">RERANK</span></p>
+</div>
+</div>
+
+<div aria-hidden="true" style="position:absolute;bottom:11%;right:clamp(10px,2vw,40px);width:clamp(0px,calc((100vw - 1400px) * 100),210px);overflow:hidden;opacity:.9;animation:floaty 14s ease-in-out 2s infinite;perspective:800px">
+<div style="border:1px solid rgba(215,226,234,.14);border-radius:20px;background:rgba(18,20,22,.55);padding:14px;transform:rotateY(-12deg) rotateX(6deg)">
+<svg viewBox="0 0 160 110" width="100%" fill="none" style="display:block">
+<circle cx="80" cy="55" r="42" stroke="rgba(215,226,234,.14)" stroke-width="1"></circle>
+<circle cx="80" cy="55" r="42" stroke="#79E0C3" stroke-width="2" stroke-dasharray="211 264" stroke-linecap="round" transform="rotate(-90 80 55)" opacity=".8"></circle>
+<g><circle cx="80" cy="13" r="5" fill="#79E0C3"></circle><circle cx="120" cy="42" r="5" fill="#79E0C3" opacity=".85"></circle><circle cx="105" cy="90" r="5" fill="#79E0C3" opacity=".7"></circle><circle cx="55" cy="90" r="5" fill="#79E0C3" opacity=".6"></circle><circle cx="40" cy="42" r="5" fill="rgba(215,226,234,.22)"></circle></g>
+</svg>
+<p style="margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.55rem;letter-spacing:.18em;color:rgba(215,226,234,.42);line-height:1.7">QUORUM<br><span style="color:rgba(121,224,195,.85)">4 / 5</span></p>
+</div>
+</div>
+
+<div style="position:relative;z-index:2;width:min(880px,100%);display:flex;flex-direction:column;align-items:center;gap:clamp(28px,4vw,52px)">
+<h2 style="text-align:center;font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.04em;font-size:clamp(3rem,12vw,160px);background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 26%">About</h2>
+
+<div style="display:flex;flex-direction:column;gap:clamp(18px,2.4vw,28px);max-width:820px">
+<p style="text-align:center;font-weight:500;line-height:1.62;font-size:clamp(1rem,1.75vw,1.35rem);text-wrap:pretty;background:linear-gradient(100deg,#D7E2EA 0%,#D7E2EA 40%,rgba(215,226,234,.2) 58%,rgba(215,226,234,.2) 100%);background-size:260% 100%;background-position:0 0;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:wipe linear both;animation-timeline:view();animation-range:entry 24% cover 52%">I am a software engineer and recent Master of Science in Computer Science graduate focused on building reliable AI, backend, and distributed systems. I work across the full lifecycle of data-intensive software: designing APIs and distributed services, improving performance, deploying cloud infrastructure, and measuring reliability through production observability.</p>
+<p style="text-align:center;font-weight:500;line-height:1.62;font-size:clamp(1rem,1.75vw,1.35rem);text-wrap:pretty;background:linear-gradient(100deg,#D7E2EA 0%,#D7E2EA 40%,rgba(215,226,234,.2) 58%,rgba(215,226,234,.2) 100%);background-size:260% 100%;background-position:0 0;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:wipe linear both;animation-timeline:view();animation-range:entry 20% cover 56%">My work spans production retrieval systems and AI infrastructure, event-driven backend services, and consensus-based distributed systems. I care about the parts that decide whether software holds up in production: latency budgets, failure modes, recovery paths, and the telemetry that makes all three visible.</p>
+<p style="text-align:center;font-weight:500;line-height:1.62;font-size:clamp(1rem,1.75vw,1.35rem);text-wrap:pretty;background:linear-gradient(100deg,#D7E2EA 0%,#D7E2EA 40%,rgba(215,226,234,.2) 58%,rgba(215,226,234,.2) 100%);background-size:260% 100%;background-position:0 0;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:wipe linear both;animation-timeline:view();animation-range:entry 16% cover 60%">I am currently a Visiting Scholar in academic research, evaluating retrieval-augmented generation approaches for spatial and geographic data.</p>
+</div>
+</div>
+</section>
+
+<section id="experience" data-screen-label="Experience" style="scroll-margin-top:70px;background:#F2F5F7;border-radius:clamp(40px,5vw,60px) clamp(40px,5vw,60px) 0 0;padding:clamp(70px,9vw,128px) clamp(20px,5vw,40px);position:relative;z-index:2">
+<div style="width:min(1240px,100%);margin:0 auto">
+<h2 style="text-align:center;color:#0C0C0C;font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.86;font-size:clamp(3rem,11vw,150px);margin-bottom:clamp(56px,7vw,112px);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 26%">Experience</h2>
+
+<article style="border-top:1px solid rgba(12,12,12,.15);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%">
+<button type="button" onClick="{{ t1 }}" aria-expanded="{{ e1Open }}" style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(12px,2vw,32px);align-items:center;background:transparent;border:0;padding:clamp(22px,2.8vw,38px) 0;cursor:pointer;text-align:left;font-family:inherit;color:inherit;transition:opacity .3s" style-hover="opacity:.68">
+<div style="display:flex;gap:clamp(14px,2vw,26px);align-items:flex-start">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(.7rem,1vw,.85rem);color:rgba(12,12,12,.38);letter-spacing:.12em;padding-top:.6em">01</span>
+<span style="display:flex;flex-direction:column;gap:5px;min-width:0">
+<span style="display:block;color:#0C0C0C;font-weight:700;letter-spacing:-.02em;line-height:1.06;font-size:clamp(1.4rem,3vw,2.5rem);text-wrap:balance">Visiting Scholar</span>
+<span style="display:block;color:rgba(12,12,12,.68);font-weight:500;font-size:clamp(.88rem,1.1vw,1.02rem);line-height:1.4;text-wrap:pretty">Stony Brook University — Department of Computer Science</span>
+</span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+<span style="display:flex;flex-direction:column;gap:4px">
+<span style="display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(12,12,12,.5)">July 2026 – Present</span>
+<span style="display:block;color:rgba(12,12,12,.45);font-weight:400;font-size:clamp(.75rem,.92vw,.86rem)">Stony Brook, New York</span>
+</span>
+<span aria-hidden="true" style="flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(12,12,12,.2);display:grid;place-items:center;color:#0C0C0C;transition:transform .4s cubic-bezier(.25,.1,.25,1);transform:{{ r1 }}"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 6L8 10.5L12.5 6"></path></svg></span>
+</div>
+</button>
+<sc-if value="{{ e1Open }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2vw,32px);padding:0 0 clamp(26px,3.2vw,42px)">
+<div style="display:flex;flex-direction:column;gap:14px;padding-left:clamp(0px,3vw,44px)">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.1em;color:rgba(12,12,12,.4);line-height:1.8;max-width:320px">Full-time research, non-salaried visiting position<br>Supervisor: Professor Fusheng Wang</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start"><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">RAG</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Geographic Data</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Spatial Retrieval</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Experimentation</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Retrieval Evaluation</span></div>
+</div>
+<ul style="list-style:none;display:flex;flex-direction:column;gap:12px"><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Run experiments evaluating retrieval-augmented generation approaches on spatial and geographic data.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Analyze experimental results and compare retrieval strategies for geographic information retrieval use cases.</li></ul>
+</div>
+</sc-if>
+</article>
+<article style="border-top:1px solid rgba(12,12,12,.15);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%">
+<button type="button" onClick="{{ t2 }}" aria-expanded="{{ e2Open }}" style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(12px,2vw,32px);align-items:center;background:transparent;border:0;padding:clamp(22px,2.8vw,38px) 0;cursor:pointer;text-align:left;font-family:inherit;color:inherit;transition:opacity .3s" style-hover="opacity:.68">
+<div style="display:flex;gap:clamp(14px,2vw,26px);align-items:flex-start">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(.7rem,1vw,.85rem);color:rgba(12,12,12,.38);letter-spacing:.12em;padding-top:.6em">02</span>
+<span style="display:flex;flex-direction:column;gap:5px;min-width:0">
+<span style="display:block;color:#0C0C0C;font-weight:700;letter-spacing:-.02em;line-height:1.06;font-size:clamp(1.4rem,3vw,2.5rem);text-wrap:balance">Software Engineer Intern</span>
+<span style="display:block;color:rgba(12,12,12,.68);font-weight:500;font-size:clamp(.88rem,1.1vw,1.02rem);line-height:1.4;text-wrap:pretty">EchoStar Corporation — Boost Mobile 5G</span>
+</span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+<span style="display:flex;flex-direction:column;gap:4px">
+<span style="display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(12,12,12,.5)">May 2025 – August 2025</span>
+<span style="display:block;color:rgba(12,12,12,.45);font-weight:400;font-size:clamp(.75rem,.92vw,.86rem)">Littleton, Colorado, United States</span>
+</span>
+<span aria-hidden="true" style="flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(12,12,12,.2);display:grid;place-items:center;color:#0C0C0C;transition:transform .4s cubic-bezier(.25,.1,.25,1);transform:{{ r2 }}"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 6L8 10.5L12.5 6"></path></svg></span>
+</div>
+</button>
+<sc-if value="{{ e2Open }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2vw,32px);padding:0 0 clamp(26px,3.2vw,42px)">
+<div style="display:flex;flex-direction:column;gap:14px;padding-left:clamp(0px,3vw,44px)">
+
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start"><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Python</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Go</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">TypeScript</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">React</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Amazon Bedrock</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Amazon S3 Vectors</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">AWS Lambda</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">EC2</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">CloudWatch</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Docker</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">CI/CD</span></div>
+</div>
+<ul style="list-style:none;display:flex;flex-direction:column;gap:12px"><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Cut RAG retrieval cost by 60%, representing approximately $15,000 in annualized savings, while maintaining 750 ms p95 latency by re-architecting a backend retrieval layer and migrating more than 500,000 embeddings to Amazon S3 Vectors with Amazon Bedrock.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Shipped production full-stack tooling in Python, TypeScript, Go, and React, delivering self-service access to more than 20,000 reports and reducing operational overhead by over 70% through Docker and CI-based deployments.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Implemented service telemetry and observability supporting 99.9% uptime using CloudWatch metrics, structured logging, alerting, and operational dashboards across AWS EC2 and Lambda.</li></ul>
+</div>
+</sc-if>
+</article>
+<article style="border-top:1px solid rgba(12,12,12,.15);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%">
+<button type="button" onClick="{{ t3 }}" aria-expanded="{{ e3Open }}" style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(12px,2vw,32px);align-items:center;background:transparent;border:0;padding:clamp(22px,2.8vw,38px) 0;cursor:pointer;text-align:left;font-family:inherit;color:inherit;transition:opacity .3s" style-hover="opacity:.68">
+<div style="display:flex;gap:clamp(14px,2vw,26px);align-items:flex-start">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(.7rem,1vw,.85rem);color:rgba(12,12,12,.38);letter-spacing:.12em;padding-top:.6em">03</span>
+<span style="display:flex;flex-direction:column;gap:5px;min-width:0">
+<span style="display:block;color:#0C0C0C;font-weight:700;letter-spacing:-.02em;line-height:1.06;font-size:clamp(1.4rem,3vw,2.5rem);text-wrap:balance">Graduate Research Assistant — PoliTech Labs</span>
+<span style="display:block;color:rgba(12,12,12,.68);font-weight:500;font-size:clamp(.88rem,1.1vw,1.02rem);line-height:1.4;text-wrap:pretty">Stony Brook University</span>
+</span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+<span style="display:flex;flex-direction:column;gap:4px">
+<span style="display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(12,12,12,.5)">August 2024 – May 2026</span>
+<span style="display:block;color:rgba(12,12,12,.45);font-weight:400;font-size:clamp(.75rem,.92vw,.86rem)">Stony Brook, New York</span>
+</span>
+<span aria-hidden="true" style="flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(12,12,12,.2);display:grid;place-items:center;color:#0C0C0C;transition:transform .4s cubic-bezier(.25,.1,.25,1);transform:{{ r3 }}"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 6L8 10.5L12.5 6"></path></svg></span>
+</div>
+</button>
+<sc-if value="{{ e3Open }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2vw,32px);padding:0 0 clamp(26px,3.2vw,42px)">
+<div style="display:flex;flex-direction:column;gap:14px;padding-left:clamp(0px,3vw,44px)">
+
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start"><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Java</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Spring Boot</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">PostgreSQL</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">REST APIs</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Grafana</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">GitHub Actions</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">HPC</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Distributed Analytics</span></div>
+</div>
+<ul style="list-style:none;display:flex;flex-direction:column;gap:12px"><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Improved REST API query performance by 40% across more than 100,000 records by designing Spring Boot services with optimized PostgreSQL indexing, caching, and transactional consistency.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Built a distributed analytics platform in Java, Spring Boot, and PostgreSQL, achieving 3× throughput across more than 20,000 records on high-performance computing clusters.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Built Grafana dashboards for latency, throughput, errors, and p50, p90, and p99 performance, and automated regression testing and CI/CD gates with GitHub Actions.</li></ul>
+</div>
+</sc-if>
+</article>
+<article style="border-top:1px solid rgba(12,12,12,.15);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 20%">
+<button type="button" onClick="{{ t4 }}" aria-expanded="{{ e4Open }}" style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(12px,2vw,32px);align-items:center;background:transparent;border:0;padding:clamp(22px,2.8vw,38px) 0;cursor:pointer;text-align:left;font-family:inherit;color:inherit;transition:opacity .3s" style-hover="opacity:.68">
+<div style="display:flex;gap:clamp(14px,2vw,26px);align-items:flex-start">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(.7rem,1vw,.85rem);color:rgba(12,12,12,.38);letter-spacing:.12em;padding-top:.6em">04</span>
+<span style="display:flex;flex-direction:column;gap:5px;min-width:0">
+<span style="display:block;color:#0C0C0C;font-weight:700;letter-spacing:-.02em;line-height:1.06;font-size:clamp(1.4rem,3vw,2.5rem);text-wrap:balance">Software Engineer</span>
+<span style="display:block;color:rgba(12,12,12,.68);font-weight:500;font-size:clamp(.88rem,1.1vw,1.02rem);line-height:1.4;text-wrap:pretty">Marvel Geospatial Solutions</span>
+</span>
+</div>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+<span style="display:flex;flex-direction:column;gap:4px">
+<span style="display:block;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(12,12,12,.5)">June 2023 – June 2024</span>
+
+</span>
+<span aria-hidden="true" style="flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(12,12,12,.2);display:grid;place-items:center;color:#0C0C0C;transition:transform .4s cubic-bezier(.25,.1,.25,1);transform:{{ r4 }}"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3.5 6L8 10.5L12.5 6"></path></svg></span>
+</div>
+</button>
+<sc-if value="{{ e4Open }}" hint-placeholder-val="{{ true }}">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2vw,32px);padding:0 0 clamp(26px,3.2vw,42px)">
+<div style="display:flex;flex-direction:column;gap:14px;padding-left:clamp(0px,3vw,44px)">
+
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start"><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Java</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Kafka</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">PostgreSQL</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">AWS</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Docker</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Kubernetes</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Redis</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">ETL</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Event-Driven Architecture</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">Grafana</span><span style="padding:6px 13px;border-radius:999px;border:1px solid rgba(12,12,12,.16);color:rgba(12,12,12,.66);font-size:.72rem;font-weight:500">CI/CD</span></div>
+</div>
+<ul style="list-style:none;display:flex;flex-direction:column;gap:12px"><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Architected event-driven backend services and ETL pipelines in Java, Kafka, PostgreSQL, and AWS, then scaled throughput from 1K to 16K events per second by migrating workloads to horizontally scaled services on Docker and Kubernetes.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Cut API p95 latency from 1.4 seconds to 280 milliseconds by profiling slow request paths, tuning PostgreSQL queries and indexes, adding Redis caching, and optimizing frequently accessed data flows.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Improved production reliability through idempotent processing, retries, dead-letter queues, health checks, and automated recovery; implemented Grafana monitoring and alerting that cut recurring failures by 70% and maintained 99.95% availability.</li><li style="display:flex;gap:12px;color:rgba(12,12,12,.78);font-weight:300;font-size:clamp(.88rem,1.08vw,1.02rem);line-height:1.6;text-wrap:pretty"><span aria-hidden="true" style="flex:none;width:5px;height:5px;border-radius:50%;background:#0C0C0C;opacity:.4;margin-top:.62em"></span>Owned customer-facing backend services across implementation, testing, CI/CD, Kubernetes deployment, monitoring, and incident response; partnered with engineers and product managers to evaluate architectural trade-offs and prioritize system improvements.</li></ul>
+</div>
+</sc-if>
+</article>
+<div style="border-top:1px solid rgba(12,12,12,.15)"></div>
+</div>
+</section>
+
+<section id="projects" data-screen-label="Featured Projects" style="scroll-margin-top:70px;background:#0C0C0C;border-radius:clamp(40px,5vw,60px) clamp(40px,5vw,60px) 0 0;margin-top:clamp(-56px,-4vw,-40px);position:relative;z-index:10;padding:clamp(80px,10vw,144px) clamp(20px,5vw,40px) clamp(60px,7vw,90px)">
+<div style="width:min(1400px,100%);margin:0 auto">
+<div style="display:flex;flex-direction:column;gap:18px;margin-bottom:clamp(40px,5vw,72px)">
+<h2 style="font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-size:clamp(3rem,10vw,145px);background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 26%">Featured Projects</h2>
+<p style="max-width:620px;color:rgba(215,226,234,.58);font-weight:300;line-height:1.66;font-size:clamp(.9rem,1.15vw,1.1rem);text-wrap:pretty">Systems built around consensus, retrieval, privacy, automation, and interactive data exploration.</p>
+</div>
+
+<div style="perspective:1800px">
+
+<div style="min-height:clamp(600px,94vh,900px);view-timeline-name:--c1;view-timeline-axis:block;position:relative">
+<article style="position:sticky;top:clamp(84px,10vh,116px);transform-origin:top center;will-change:transform;animation:stack linear both;animation-timeline:--c1;animation-range:exit 0% exit 100%;border-radius:clamp(30px,4vw,58px);border:1px solid rgba(215,226,234,.28);background:#111315;padding:clamp(18px,2.4vw,34px);overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.6vw,40px);align-content:start">
+<div style="display:flex;flex-direction:column;gap:clamp(12px,1.5vw,18px);min-width:0">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.36)">01</span>
+<span style="padding:5px 12px;border-radius:999px;border:1px solid rgba(142,167,255,.35);color:#8EA7FF;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Distributed Systems</span>
+</div>
+<h3 style="font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.1rem,4.6vw,3.8rem);color:#EEF6FA">ShardVault</h3>
+<div style="display:flex;flex-direction:column;gap:11px">
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Problem</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Distributed financial systems must execute transactions consistently across multiple data shards while remaining correct when replicas fail or behave maliciously.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Implementation</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Built a sharded banking system in Go using PBFT for Byzantine-fault-tolerant consensus, Two-Phase Commit for cross-shard atomicity, write-ahead logging for recovery, and cryptographic signatures for transaction authentication.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:#79E0C3;text-transform:uppercase;margin-bottom:3px">Result</p><p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Supported atomic intra-shard and cross-shard transactions with ordered execution, retries, rollback, persistent state, and Byzantine fault tolerance within each replica cluster.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:auto">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem;font-weight:400">Go</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">PBFT</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Two-Phase Commit</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Distributed Systems</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Sharding</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">RPC</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">SQLite</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">WAL</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">RSA</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Threshold Signatures</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://github.com/GSR2401/ShardVault---Byzantine-Fault-Tolerant-Distributed-Banking" target="_blank" rel="noopener noreferrer" aria-label="ShardVault source code on GitHub" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;border:2px solid rgba(215,226,234,.24);color:#D7E2EA;font-weight:500;font-size:.86rem;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px);color:#D7E2EA"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</div>
+</div>
+<div style="min-width:0;display:flex;align-items:center;justify-content:center;border-radius:clamp(20px,2.6vw,36px);border:1px solid rgba(215,226,234,.1);background:radial-gradient(120% 110% at 50% 0%,rgba(142,167,255,.1),transparent 60%),#0C0E10;padding:clamp(14px,1.8vw,26px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.04) 1px,transparent 1px);background-size:30px 30px"></div>
+<svg viewBox="0 0 440 330" width="100%" style="position:relative;display:block;max-height:52vh" role="img" aria-label="Diagram: three shard clusters of four replicas running PBFT, with a cross-shard transaction moving through prepare, consensus and commit.">
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="rgba(215,226,234,.42)" font-size="8.5" letter-spacing="1.6">
+<text x="14" y="20">CROSS-SHARD TRANSACTION</text><text x="330" y="20" fill="rgba(121,224,195,.85)">2PC · PBFT</text>
+</g>
+<g>
+<rect x="14" y="34" width="126" height="24" rx="12" fill="rgba(142,167,255,.1)" stroke="rgba(142,167,255,.35)"></rect><text x="77" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" letter-spacing="1.6" fill="#8EA7FF">PREPARE</text>
+<rect x="157" y="34" width="126" height="24" rx="12" fill="rgba(142,167,255,.1)" stroke="rgba(142,167,255,.35)"></rect><text x="220" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" letter-spacing="1.6" fill="#8EA7FF">CONSENSUS</text>
+<rect x="300" y="34" width="126" height="24" rx="12" fill="rgba(121,224,195,.12)" stroke="rgba(121,224,195,.4)"></rect><text x="363" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" letter-spacing="1.6" fill="#79E0C3">COMMIT</text>
+<path d="M140 46 L157 46" stroke="rgba(215,226,234,.3)" stroke-width="1.2"></path><path d="M283 46 L300 46" stroke="rgba(215,226,234,.3)" stroke-width="1.2"></path>
+<circle r="3.6" fill="#79E0C3"><animateMotion dur="5s" repeatCount="indefinite" path="M77 46 L363 46"></animateMotion></circle>
+</g>
+<g>
+<rect x="14" y="86" width="126" height="150" rx="16" fill="rgba(18,20,22,.7)" stroke="rgba(215,226,234,.14)"></rect>
+<rect x="157" y="86" width="126" height="150" rx="16" fill="rgba(18,20,22,.7)" stroke="rgba(142,167,255,.3)"></rect>
+<rect x="300" y="86" width="126" height="150" rx="16" fill="rgba(18,20,22,.7)" stroke="rgba(215,226,234,.14)"></rect>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="rgba(215,226,234,.45)" text-anchor="middle">
+<text x="77" y="104">SHARD 1</text><text x="220" y="104">SHARD 2</text><text x="363" y="104">SHARD 3</text>
+</g>
+<g stroke="rgba(142,167,255,.25)" stroke-width=".9" fill="none">
+<path d="M52 140 L102 140 L102 190 L52 190 Z"></path><path d="M52 140 L102 190 M102 140 L52 190"></path>
+<path d="M195 140 L245 140 L245 190 L195 190 Z"></path><path d="M195 140 L245 190 M245 140 L195 190"></path>
+<path d="M338 140 L388 140 L388 190 L338 190 Z"></path><path d="M338 140 L388 190 M388 140 L338 190"></path>
+</g>
+<g fill="#0C0C0C" stroke="rgba(121,224,195,.6)" stroke-width="1.2">
+<circle cx="52" cy="140" r="8"></circle><circle cx="102" cy="140" r="8"></circle><circle cx="52" cy="190" r="8"></circle><circle cx="102" cy="190" r="8"></circle>
+<circle cx="195" cy="140" r="8"></circle><circle cx="245" cy="140" r="8"></circle><circle cx="195" cy="190" r="8"></circle>
+<circle cx="338" cy="140" r="8"></circle><circle cx="388" cy="140" r="8"></circle><circle cx="338" cy="190" r="8"></circle><circle cx="388" cy="190" r="8"></circle>
+</g>
+<circle cx="245" cy="190" r="8" fill="#0C0C0C" stroke="#D997FF" stroke-width="1.4" style="animation:blink 2.4s ease-in-out infinite"></circle>
+<circle cx="52" cy="140" r="12" fill="none" stroke="rgba(121,224,195,.4)" style="transform-origin:52px 140px;animation:ping 3s ease-out infinite"></circle>
+<circle cx="195" cy="140" r="12" fill="none" stroke="rgba(142,167,255,.4)" style="transform-origin:195px 140px;animation:ping 3s ease-out 1s infinite"></circle>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(215,226,234,.34)" text-anchor="middle">
+<text x="77" y="216">4 REPLICAS</text><text x="220" y="216">PRIMARY</text><text x="363" y="216">4 REPLICAS</text>
+</g>
+</g>
+<g>
+<rect x="157" y="248" width="126" height="22" rx="11" fill="rgba(217,151,255,.1)" stroke="rgba(217,151,255,.4)"></rect>
+<text x="220" y="263" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="#D997FF">BYZANTINE NODE ISOLATED</text>
+<rect x="14" y="284" width="412" height="30" rx="12" fill="rgba(121,224,195,.07)" stroke="rgba(121,224,195,.28)"></rect>
+<text x="30" y="303" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" letter-spacing="1.6" fill="#79E0C3">ATOMIC COMMIT · WAL FLUSHED · f = 1 TOLERATED</text>
+</g>
+</svg>
+</div>
+</article>
+</div>
+
+<div style="min-height:clamp(600px,94vh,900px);view-timeline-name:--c2;view-timeline-axis:block;position:relative">
+<article style="position:sticky;top:calc(clamp(84px,10vh,116px) + 14px);transform-origin:top center;will-change:transform;animation:stack linear both;animation-timeline:--c2;animation-range:exit 0% exit 100%;border-radius:clamp(30px,4vw,58px);border:1px solid rgba(215,226,234,.28);background:#111315;padding:clamp(18px,2.4vw,34px);overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.6vw,40px);align-content:start">
+<div style="display:flex;flex-direction:column;gap:clamp(12px,1.5vw,18px);min-width:0">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.36)">02</span>
+<span style="padding:5px 12px;border-radius:999px;border:1px solid rgba(217,151,255,.35);color:#D997FF;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Interactive Analytics</span>
+</div>
+<h3 style="font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.1rem,4.6vw,3.8rem);color:#EEF6FA">TrafficLens</h3>
+<div style="display:flex;flex-direction:column;gap:11px">
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Problem</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Large traffic-accident datasets are difficult to explore because patterns span geography, time, weather, visibility, severity, and other interacting dimensions.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Implementation</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Built an interactive traffic-analysis platform with a Flask and Pandas REST API and a React frontend containing coordinated maps, time-series views, sunburst charts, parallel coordinates, radial summaries, and multidimensional filters.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:#79E0C3;text-transform:uppercase;margin-bottom:3px">Result</p><p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Enabled users to filter accident data by geography, time, weather, visibility, and numeric ranges while reflecting selections across coordinated visualizations and aggregated summaries.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:auto">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">React</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">JavaScript</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Python</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Flask</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Pandas</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">REST APIs</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Data Visualization</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Flask-Caching</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Interactive Analytics</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://github.com/GSR2401/Traffic-Lens" target="_blank" rel="noopener noreferrer" aria-label="TrafficLens source code on GitHub" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;border:2px solid rgba(215,226,234,.24);color:#D7E2EA;font-weight:500;font-size:.86rem;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px)"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+<a href="https://youtu.be/sLerU2EOjVk" target="_blank" rel="noopener noreferrer" aria-label="TrafficLens demo walkthrough video" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;color:#F2F5F7;font-weight:600;font-size:.86rem;background:linear-gradient(123deg,#142541 7%,#485cc7 38%,#6557b8 70%,#157d72 100%);box-shadow:0 4px 18px rgba(72,92,199,.26),4px 4px 14px rgba(121,224,195,.14) inset;transition:transform .3s,box-shadow .3s" style-hover="transform:translateY(-2px);box-shadow:0 10px 28px rgba(72,92,199,.4),4px 4px 14px rgba(121,224,195,.2) inset">Live Demo<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg></a>
+</div>
+</div>
+<div style="min-width:0;display:flex;align-items:center;justify-content:center;border-radius:clamp(20px,2.6vw,36px);border:1px solid rgba(215,226,234,.1);background:radial-gradient(120% 110% at 50% 0%,rgba(217,151,255,.08),transparent 60%),#0C0E10;padding:clamp(14px,1.8vw,26px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.04) 1px,transparent 1px);background-size:30px 30px"></div>
+<svg viewBox="0 0 440 330" width="100%" style="position:relative;display:block;max-height:52vh" role="img" aria-label="Coordinated analytics dashboard mockup: geographic point density, time series, radial summary, parallel coordinates and filter chips.">
+<g>
+<rect x="10" y="10" width="76" height="20" rx="10" fill="rgba(142,167,255,.14)" stroke="rgba(142,167,255,.4)"></rect><text x="48" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#8EA7FF">WEATHER</text>
+<rect x="92" y="10" width="76" height="20" rx="10" fill="rgba(215,226,234,.05)" stroke="rgba(215,226,234,.16)"></rect><text x="130" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="rgba(215,226,234,.5)">SEVERITY</text>
+<rect x="174" y="10" width="88" height="20" rx="10" fill="rgba(215,226,234,.05)" stroke="rgba(215,226,234,.16)"></rect><text x="218" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="rgba(215,226,234,.5)">VISIBILITY</text>
+<rect x="268" y="10" width="76" height="20" rx="10" fill="rgba(121,224,195,.12)" stroke="rgba(121,224,195,.38)"></rect><text x="306" y="24" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="#79E0C3">HOUR</text>
+<text x="430" y="24" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="rgba(215,226,234,.34)">4 FILTERS</text>
+</g>
+<g>
+<rect x="10" y="42" width="252" height="152" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.12)"></rect>
+<text x="24" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.6" fill="rgba(215,226,234,.4)">GEOGRAPHIC DENSITY</text>
+<g fill="#8EA7FF">
+<circle cx="46" cy="88" r="2.6" opacity=".5"></circle><circle cx="70" cy="100" r="3.4" opacity=".75"></circle><circle cx="92" cy="84" r="2.2" opacity=".45"></circle><circle cx="112" cy="106" r="4" opacity=".85"></circle><circle cx="60" cy="128" r="2.8" opacity=".55"></circle><circle cx="86" cy="140" r="2.2" opacity=".4"></circle><circle cx="132" cy="92" r="2.6" opacity=".5"></circle><circle cx="150" cy="120" r="3.2" opacity=".65"></circle><circle cx="120" cy="152" r="2.4" opacity=".45"></circle><circle cx="176" cy="98" r="2.2" opacity=".4"></circle><circle cx="196" cy="132" r="3" opacity=".6"></circle><circle cx="222" cy="110" r="2.6" opacity=".5"></circle><circle cx="238" cy="146" r="2.2" opacity=".38"></circle><circle cx="166" cy="160" r="2.4" opacity=".42"></circle><circle cx="206" cy="164" r="2" opacity=".35"></circle><circle cx="44" cy="152" r="2" opacity=".35"></circle>
+</g>
+<rect x="96" y="76" width="72" height="60" rx="8" fill="rgba(121,224,195,.08)" stroke="#79E0C3" stroke-width="1.2" stroke-dasharray="5 4" style="animation:blink 4s ease-in-out infinite"></rect>
+<text x="132" y="150" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="#79E0C3">SELECTED REGION</text>
+<text x="24" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(215,226,234,.3)">LINKED BRUSH → ALL VIEWS</text>
+</g>
+<g>
+<rect x="272" y="42" width="158" height="152" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.12)"></rect>
+<text x="286" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.6" fill="rgba(215,226,234,.4)">RADIAL SUMMARY</text>
+<circle cx="351" cy="126" r="46" fill="none" stroke="rgba(215,226,234,.1)"></circle>
+<circle cx="351" cy="126" r="34" fill="none" stroke="rgba(215,226,234,.08)"></circle>
+<circle cx="351" cy="126" r="46" fill="none" stroke="#8EA7FF" stroke-width="7" stroke-dasharray="120 289" transform="rotate(-90 351 126)" opacity=".8"></circle>
+<circle cx="351" cy="126" r="34" fill="none" stroke="#79E0C3" stroke-width="7" stroke-dasharray="74 214" transform="rotate(-90 351 126)" opacity=".75"></circle>
+<circle cx="351" cy="126" r="22" fill="none" stroke="#D997FF" stroke-width="7" stroke-dasharray="42 138" transform="rotate(-90 351 126)" opacity=".7"></circle>
+</g>
+<g>
+<rect x="10" y="204" width="252" height="112" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.12)"></rect>
+<text x="24" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.6" fill="rgba(215,226,234,.4)">INCIDENTS / HOUR</text>
+<path d="M24 296 L52 282 L80 288 L108 258 L136 268 L164 240 L192 252 L220 232 L248 244" fill="none" stroke="#8EA7FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="600" style="animation:traceIn linear both;animation-timeline:view();animation-range:entry 10% cover 45%"></path>
+<path d="M24 300 L52 294 L80 298 L108 286 L136 292 L164 278 L192 286 L220 274 L248 282" fill="none" stroke="rgba(121,224,195,.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+<g fill="#8EA7FF"><circle cx="164" cy="240" r="2.6"></circle><circle cx="220" cy="232" r="2.6"></circle></g>
+<g stroke="rgba(215,226,234,.08)"><path d="M24 306 L248 306"></path></g>
+</g>
+<g>
+<rect x="272" y="204" width="158" height="112" rx="14" fill="rgba(18,20,22,.72)" stroke="rgba(215,226,234,.12)"></rect>
+<text x="286" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.6" fill="rgba(215,226,234,.4)">PARALLEL COORDS</text>
+<g stroke="rgba(215,226,234,.14)"><path d="M292 234 L292 302"></path><path d="M326 234 L326 302"></path><path d="M360 234 L360 302"></path><path d="M394 234 L394 302"></path><path d="M420 234 L420 302"></path></g>
+<g fill="none" stroke-width="1.1" stroke-linecap="round">
+<path d="M292 250 L326 276 L360 244 L394 290 L420 262" stroke="rgba(142,167,255,.75)"></path>
+<path d="M292 272 L326 250 L360 288 L394 258 L420 284" stroke="rgba(121,224,195,.6)"></path>
+<path d="M292 292 L326 296 L360 266 L394 274 L420 246" stroke="rgba(217,151,255,.5)"></path>
+<path d="M292 258 L326 288 L360 274 L394 246 L420 296" stroke="rgba(215,226,234,.22)"></path>
+</g>
+</g>
+</svg>
+</div>
+</article>
+</div>
+
+<div style="min-height:clamp(600px,94vh,900px);view-timeline-name:--c3;view-timeline-axis:block;position:relative">
+<article style="position:sticky;top:calc(clamp(84px,10vh,116px) + 28px);transform-origin:top center;will-change:transform;animation:stack linear both;animation-timeline:--c3;animation-range:exit 0% exit 100%;border-radius:clamp(30px,4vw,58px);border:1px solid rgba(215,226,234,.28);background:#111315;padding:clamp(18px,2.4vw,34px);overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.6vw,40px);align-content:start">
+<div style="display:flex;flex-direction:column;gap:clamp(12px,1.5vw,18px);min-width:0">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.36)">03</span>
+<span style="padding:5px 12px;border-radius:999px;border:1px solid rgba(121,224,195,.35);color:#79E0C3;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Local Multimodal AI</span>
+</div>
+<h3 style="font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.1rem,4.6vw,3.8rem);color:#EEF6FA">PrivateRecall</h3>
+<div style="display:flex;flex-direction:column;gap:11px">
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Problem</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Personal memory applications often require users to upload sensitive screenshots, recordings, and notes to external cloud services.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Implementation</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Built a privacy-first multimodal second brain that captions screenshots with BLIP, transcribes voice notes with Whisper, creates embeddings with SentenceTransformers, and stores them locally using FAISS and SQLite for natural-language retrieval.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:#79E0C3;text-transform:uppercase;margin-bottom:3px">Result</p><p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Enabled users to privately ingest, search, and summarize visual and audio memories entirely on-device, with a Streamlit interface for recall and weekly reflections and optional local summaries through Ollama.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:auto">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Python</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">BLIP</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Whisper</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">SentenceTransformers</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">FAISS</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">SQLite</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Streamlit</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Ollama</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Multimodal AI</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Vector Search</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://github.com/GSR2401/PrivateRecall" target="_blank" rel="noopener noreferrer" aria-label="PrivateRecall source code on GitHub" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;border:2px solid rgba(215,226,234,.24);color:#D7E2EA;font-weight:500;font-size:.86rem;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px)"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</div>
+</div>
+<div style="min-width:0;display:flex;align-items:center;justify-content:center;border-radius:clamp(20px,2.6vw,36px);border:1px solid rgba(215,226,234,.1);background:radial-gradient(120% 110% at 50% 0%,rgba(121,224,195,.09),transparent 60%),#0C0E10;padding:clamp(14px,1.8vw,26px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.04) 1px,transparent 1px);background-size:30px 30px"></div>
+<svg viewBox="0 0 440 330" width="100%" style="position:relative;display:block;max-height:52vh" role="img" aria-label="On-device pipeline: screenshots, voice notes and text notes pass through BLIP and Whisper into embeddings stored in FAISS and SQLite for local recall.">
+<rect x="6" y="6" width="428" height="318" rx="20" fill="none" stroke="rgba(121,224,195,.22)" stroke-dasharray="8 6"></rect>
+<g>
+<rect x="20" y="34" width="120" height="30" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.16)"></rect><text x="80" y="53" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.62)">SCREENSHOTS</text>
+<rect x="160" y="34" width="120" height="30" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.16)"></rect><text x="220" y="53" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.62)">VOICE NOTES</text>
+<rect x="300" y="34" width="120" height="30" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.16)"></rect><text x="360" y="53" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.62)">TEXT NOTES</text>
+</g>
+<g stroke="rgba(142,167,255,.35)" stroke-width="1.2" stroke-dasharray="4 5" fill="none" style="animation:dashFlow 9s linear infinite">
+<path d="M80 64 L80 96"></path><path d="M220 64 L220 96"></path><path d="M360 64 L360 96"></path>
+</g>
+<g>
+<rect x="20" y="96" width="260" height="30" rx="10" fill="rgba(142,167,255,.1)" stroke="rgba(142,167,255,.35)"></rect><text x="150" y="115" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#8EA7FF">BLIP CAPTION + WHISPER TRANSCRIBE</text>
+<rect x="300" y="96" width="120" height="30" rx="10" fill="rgba(215,226,234,.05)" stroke="rgba(215,226,234,.16)"></rect><text x="360" y="115" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.5)">DIRECT TEXT</text>
+</g>
+<path d="M150 126 L220 154 M360 126 L220 154" stroke="rgba(142,167,255,.3)" stroke-width="1.2" fill="none"></path>
+<g>
+<rect x="120" y="154" width="200" height="30" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.18)"></rect><text x="220" y="173" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.68)">SENTENCE TRANSFORMERS</text>
+<path d="M220 184 L220 210" stroke="rgba(121,224,195,.4)" stroke-width="1.2" stroke-dasharray="4 5" style="animation:dashFlow 8s linear infinite"></path>
+<circle r="3.4" fill="#79E0C3"><animateMotion dur="4.4s" repeatCount="indefinite" path="M220 154 L220 210"></animateMotion></circle>
+</g>
+<g>
+<rect x="52" y="210" width="150" height="52" rx="14" fill="rgba(18,20,22,.8)" stroke="rgba(121,224,195,.3)"></rect>
+<text x="127" y="230" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#79E0C3">FAISS INDEX</text>
+<g fill="#79E0C3" opacity=".7"><circle cx="88" cy="246" r="2.4"></circle><circle cx="104" cy="252" r="2"></circle><circle cx="120" cy="242" r="2.6"></circle><circle cx="136" cy="250" r="2.2"></circle><circle cx="152" cy="244" r="2"></circle><circle cx="166" cy="252" r="2.4"></circle></g>
+<rect x="238" y="210" width="150" height="52" rx="14" fill="rgba(18,20,22,.8)" stroke="rgba(142,167,255,.3)"></rect>
+<text x="313" y="230" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#8EA7FF">SQLITE METADATA</text>
+<g fill="rgba(142,167,255,.5)"><rect x="262" y="240" width="102" height="4" rx="2"></rect><rect x="262" y="248" width="72" height="4" rx="2"></rect></g>
+</g>
+<g>
+<rect x="120" y="278" width="200" height="30" rx="10" fill="rgba(121,224,195,.1)" stroke="rgba(121,224,195,.38)"></rect>
+<text x="220" y="297" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#79E0C3">LOCAL RECALL</text>
+<path d="M127 262 L180 278 M313 262 L260 278" stroke="rgba(121,224,195,.3)" stroke-width="1.2" fill="none"></path>
+</g>
+<g transform="translate(346,270)">
+<path d="M14 2 L26 8 V17 C26 24 20 29 14 31 C8 29 2 24 2 17 V8 Z" fill="rgba(121,224,195,.1)" stroke="#79E0C3" stroke-width="1.2"></path>
+<path d="M10 15 V12 a4 4 0 0 1 8 0 v3" fill="none" stroke="#79E0C3" stroke-width="1.2"></path>
+<rect x="9" y="15" width="10" height="8" rx="2" fill="#79E0C3" opacity=".75"></rect>
+</g>
+<text x="330" y="322" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.6" fill="rgba(121,224,195,.8)">DATA NEVER LEAVES DEVICE</text>
+</svg>
+</div>
+</article>
+</div>
+
+<div style="min-height:clamp(600px,94vh,900px);view-timeline-name:--c4;view-timeline-axis:block;position:relative">
+<article style="position:sticky;top:calc(clamp(84px,10vh,116px) + 42px);transform-origin:top center;will-change:transform;animation:stack linear both;animation-timeline:--c4;animation-range:exit 0% exit 100%;border-radius:clamp(30px,4vw,58px);border:1px solid rgba(215,226,234,.28);background:#111315;padding:clamp(18px,2.4vw,34px);overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.6vw,40px);align-content:start">
+<div style="display:flex;flex-direction:column;gap:clamp(12px,1.5vw,18px);min-width:0">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.36)">04</span>
+<span style="padding:5px 12px;border-radius:999px;border:1px solid rgba(142,167,255,.35);color:#8EA7FF;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Automation</span>
+</div>
+<h3 style="font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.1rem,4.6vw,3.8rem);color:#EEF6FA">JobHunt AI</h3>
+<div style="display:flex;flex-direction:column;gap:11px">
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Problem</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Job seekers repeatedly search across roles and locations, remove duplicate listings, and manually transfer new opportunities into application trackers.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Implementation</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Built an automated LinkedIn job-discovery system that searches five role categories across 17 U.S. cities, deduplicates listings, writes new opportunities to Google Sheets, and executes every four hours through GitHub Actions without requiring a LinkedIn login.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:#79E0C3;text-transform:uppercase;margin-bottom:3px">Result</p><p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Automated 85 configured role-and-location searches per run and created a centralized application tracker; the repository documents an example run that processed 312 listings in approximately 342 seconds.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:auto">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Python</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Playwright</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Google Sheets API</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">GitHub Actions</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">YAML</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Web Automation</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Data Deduplication</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://github.com/GSR2401/linkedin-job-bot" target="_blank" rel="noopener noreferrer" aria-label="JobHunt AI source code on GitHub" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;border:2px solid rgba(215,226,234,.24);color:#D7E2EA;font-weight:500;font-size:.86rem;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px)"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</div>
+</div>
+<div style="min-width:0;display:flex;align-items:center;justify-content:center;border-radius:clamp(20px,2.6vw,36px);border:1px solid rgba(215,226,234,.1);background:radial-gradient(120% 110% at 50% 0%,rgba(142,167,255,.09),transparent 60%),#0C0E10;padding:clamp(14px,1.8vw,26px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.04) 1px,transparent 1px);background-size:30px 30px"></div>
+<svg viewBox="0 0 440 330" width="100%" style="position:relative;display:block;max-height:52vh" role="img" aria-label="Workflow: five role categories times seventeen cities equals eighty-five search configurations, running through Playwright, deduplication and Google Sheets every four hours.">
+<g>
+<rect x="14" y="18" width="118" height="72" rx="14" fill="rgba(18,20,22,.75)" stroke="rgba(215,226,234,.14)"></rect>
+<text x="73" y="44" text-anchor="middle" font-size="24" font-weight="700" font-family="Kanit,sans-serif" fill="#D7E2EA">5</text>
+<text x="73" y="62" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.45)">ROLE</text>
+<text x="73" y="74" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.45)">CATEGORIES</text>
+<text x="152" y="60" text-anchor="middle" font-size="18" font-family="Kanit,sans-serif" fill="rgba(215,226,234,.4)">×</text>
+<rect x="172" y="18" width="118" height="72" rx="14" fill="rgba(18,20,22,.75)" stroke="rgba(215,226,234,.14)"></rect>
+<text x="231" y="44" text-anchor="middle" font-size="24" font-weight="700" font-family="Kanit,sans-serif" fill="#D7E2EA">17</text>
+<text x="231" y="62" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.45)">U.S. CITIES</text>
+<text x="310" y="60" text-anchor="middle" font-size="18" font-family="Kanit,sans-serif" fill="rgba(215,226,234,.4)">=</text>
+<rect x="330" y="18" width="96" height="72" rx="14" fill="rgba(142,167,255,.12)" stroke="rgba(142,167,255,.4)"></rect>
+<text x="378" y="46" text-anchor="middle" font-size="26" font-weight="800" font-family="Kanit,sans-serif" fill="#8EA7FF">85</text>
+<text x="378" y="64" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(142,167,255,.8)">SEARCH</text>
+<text x="378" y="76" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(142,167,255,.8)">CONFIGS</text>
+</g>
+<g fill="rgba(142,167,255,.3)">
+<rect x="14" y="108" width="16" height="10" rx="2"></rect><rect x="34" y="108" width="16" height="10" rx="2"></rect><rect x="54" y="108" width="16" height="10" rx="2"></rect><rect x="74" y="108" width="16" height="10" rx="2"></rect><rect x="94" y="108" width="16" height="10" rx="2"></rect><rect x="114" y="108" width="16" height="10" rx="2"></rect><rect x="134" y="108" width="16" height="10" rx="2"></rect><rect x="154" y="108" width="16" height="10" rx="2"></rect><rect x="174" y="108" width="16" height="10" rx="2"></rect><rect x="194" y="108" width="16" height="10" rx="2"></rect><rect x="214" y="108" width="16" height="10" rx="2"></rect><rect x="234" y="108" width="16" height="10" rx="2"></rect><rect x="254" y="108" width="16" height="10" rx="2"></rect><rect x="274" y="108" width="16" height="10" rx="2"></rect><rect x="294" y="108" width="16" height="10" rx="2"></rect><rect x="314" y="108" width="16" height="10" rx="2"></rect><rect x="334" y="108" width="16" height="10" rx="2"></rect>
+<rect x="14" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="34" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="54" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="74" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="94" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="114" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="134" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="154" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="174" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="194" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="214" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="234" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="254" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="274" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="294" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="314" y="122" width="16" height="10" rx="2" opacity=".8"></rect><rect x="334" y="122" width="16" height="10" rx="2" opacity=".8"></rect>
+<rect x="14" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="34" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="54" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="74" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="94" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="114" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="134" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="154" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="174" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="194" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="214" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="234" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="254" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="274" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="294" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="314" y="136" width="16" height="10" rx="2" opacity=".6"></rect><rect x="334" y="136" width="16" height="10" rx="2" opacity=".6"></rect>
+<rect x="14" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="34" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="54" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="74" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="94" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="114" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="134" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="154" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="174" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="194" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="214" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="234" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="254" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="274" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="294" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="314" y="150" width="16" height="10" rx="2" opacity=".45"></rect><rect x="334" y="150" width="16" height="10" rx="2" opacity=".45"></rect>
+<rect x="14" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="34" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="54" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="74" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="94" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="114" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="134" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="154" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="174" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="194" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="214" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="234" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="254" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="274" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="294" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="314" y="164" width="16" height="10" rx="2" opacity=".3"></rect><rect x="334" y="164" width="16" height="10" rx="2" opacity=".3"></rect>
+</g>
+<text x="366" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.2" fill="rgba(215,226,234,.34)">5 × 17</text>
+<g>
+<rect x="14" y="200" width="122" height="34" rx="12" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.16)"></rect><text x="75" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(215,226,234,.62)">PLAYWRIGHT</text>
+<rect x="159" y="200" width="122" height="34" rx="12" fill="rgba(18,20,22,.8)" stroke="rgba(142,167,255,.32)"></rect><text x="220" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#8EA7FF">DEDUPLICATION</text>
+<rect x="304" y="200" width="122" height="34" rx="12" fill="rgba(121,224,195,.1)" stroke="rgba(121,224,195,.36)"></rect><text x="365" y="221" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#79E0C3">GOOGLE SHEETS</text>
+<path d="M136 217 L159 217 M281 217 L304 217" stroke="rgba(215,226,234,.28)" stroke-width="1.2"></path>
+<circle r="3.4" fill="#8EA7FF"><animateMotion dur="5.4s" repeatCount="indefinite" path="M75 217 L365 217"></animateMotion></circle>
+</g>
+<g>
+<rect x="14" y="256" width="412" height="30" rx="12" fill="rgba(215,226,234,.04)" stroke="rgba(215,226,234,.14)"></rect>
+<circle cx="34" cy="271" r="4" fill="#79E0C3" style="animation:blink 3s ease-in-out infinite"></circle>
+<text x="50" y="275" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.6" fill="rgba(215,226,234,.6)">GITHUB ACTIONS · RUNS EVERY 4 HOURS</text>
+<text x="412" y="275" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="rgba(121,224,195,.75)">NO LOGIN</text>
+</g>
+<text x="14" y="312" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.32)">DOCUMENTED EXAMPLE RUN · 312 LISTINGS · ~342 S</text>
+</svg>
+</div>
+</article>
+</div>
+
+<div style="min-height:clamp(600px,94vh,900px);view-timeline-name:--c5;view-timeline-axis:block;position:relative">
+<article style="position:sticky;top:calc(clamp(84px,10vh,116px) + 56px);transform-origin:top center;border-radius:clamp(30px,4vw,58px);border:1px solid rgba(215,226,234,.28);background:#111315;padding:clamp(18px,2.4vw,34px);overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,2.6vw,40px);align-content:start">
+<div style="display:flex;flex-direction:column;gap:clamp(12px,1.5vw,18px);min-width:0">
+<div style="display:flex;align-items:center;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.36)">05</span>
+<span style="padding:5px 12px;border-radius:999px;border:1px solid rgba(121,224,195,.35);color:#79E0C3;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500">Retrieval-Augmented Generation</span>
+</div>
+<h3 style="font-weight:800;letter-spacing:-.03em;line-height:.94;font-size:clamp(2.1rem,4.6vw,3.8rem);color:#EEF6FA">WebWeaveAI</h3>
+<div style="display:flex;flex-direction:column;gap:11px">
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Problem</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Information distributed across websites is difficult to search conversationally without manually copying and organizing the content.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase;margin-bottom:3px">Implementation</p><p style="color:rgba(215,226,234,.66);font-weight:300;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Built a retrieval-augmented generation system that crawls webpages into Markdown, parses and indexes the content in ChromaDB, and answers natural-language questions using OpenAI models or a local Ollama model.</p></div>
+<div><p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:#79E0C3;text-transform:uppercase;margin-bottom:3px">Result</p><p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.58;font-size:clamp(.8rem,.98vw,.94rem);text-wrap:pretty">Delivered an end-to-end URL-to-answer pipeline supporting web crawling, persistent vector indexing, semantic retrieval, and conversational question answering with cloud-hosted or local models.</p></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:7px;margin-top:auto">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Python</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">RAG</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Crawl4AI</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Playwright</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">LlamaIndex</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">ChromaDB</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Hugging Face Embeddings</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">OpenAI</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.68rem">Ollama</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://github.com/GSR2401/WebWeaveAI" target="_blank" rel="noopener noreferrer" aria-label="WebWeaveAI source code on GitHub" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:11px 22px;border-radius:999px;border:2px solid rgba(215,226,234,.24);color:#D7E2EA;font-weight:500;font-size:.86rem;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-2px)"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</div>
+</div>
+<div style="min-width:0;display:flex;align-items:center;justify-content:center;border-radius:clamp(20px,2.6vw,36px);border:1px solid rgba(215,226,234,.1);background:radial-gradient(120% 110% at 50% 0%,rgba(142,167,255,.1),transparent 60%),#0C0E10;padding:clamp(14px,1.8vw,26px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;background-image:linear-gradient(rgba(215,226,234,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(215,226,234,.04) 1px,transparent 1px);background-size:30px 30px"></div>
+<svg viewBox="0 0 440 330" width="100%" style="position:relative;display:block;max-height:52vh" role="img" aria-label="URL to answer pipeline: crawl, markdown, chunk and embed, ChromaDB, retrieve, answer, with routing to OpenAI or a local Ollama model.">
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4">
+<rect x="20" y="16" width="150" height="28" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.18)"></rect><text x="95" y="34" text-anchor="middle" fill="rgba(215,226,234,.62)">URL</text>
+<rect x="20" y="58" width="150" height="28" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.18)"></rect><text x="95" y="76" text-anchor="middle" fill="rgba(215,226,234,.62)">CRAWL</text>
+<rect x="20" y="100" width="150" height="28" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.18)"></rect><text x="95" y="118" text-anchor="middle" fill="rgba(215,226,234,.62)">MARKDOWN</text>
+<rect x="20" y="142" width="150" height="28" rx="10" fill="rgba(142,167,255,.1)" stroke="rgba(142,167,255,.35)"></rect><text x="95" y="160" text-anchor="middle" fill="#8EA7FF">CHUNK + EMBED</text>
+<rect x="20" y="184" width="150" height="28" rx="10" fill="rgba(142,167,255,.1)" stroke="rgba(142,167,255,.35)"></rect><text x="95" y="202" text-anchor="middle" fill="#8EA7FF">CHROMADB</text>
+<rect x="20" y="226" width="150" height="28" rx="10" fill="rgba(18,20,22,.8)" stroke="rgba(215,226,234,.18)"></rect><text x="95" y="244" text-anchor="middle" fill="rgba(215,226,234,.62)">RETRIEVE</text>
+<rect x="20" y="272" width="150" height="32" rx="12" fill="rgba(121,224,195,.1)" stroke="rgba(121,224,195,.38)"></rect><text x="95" y="292" text-anchor="middle" fill="#79E0C3">ANSWER</text>
+</g>
+<g stroke="rgba(215,226,234,.24)" stroke-width="1.1">
+<path d="M95 44 L95 58"></path><path d="M95 86 L95 100"></path><path d="M95 128 L95 142"></path><path d="M95 170 L95 184"></path><path d="M95 212 L95 226"></path><path d="M95 254 L95 272"></path>
+</g>
+<circle r="3.6" fill="#79E0C3"><animateMotion dur="6s" repeatCount="indefinite" path="M95 30 L95 288"></animateMotion></circle>
+<g>
+<path d="M170 240 C 220 240, 220 116, 270 116" fill="none" stroke="rgba(217,151,255,.35)" stroke-width="1.2" stroke-dasharray="4 5" style="animation:dashFlow 8s linear infinite"></path>
+<path d="M170 240 C 220 240, 220 200, 270 200" fill="none" stroke="rgba(121,224,195,.35)" stroke-width="1.2" stroke-dasharray="4 5" style="animation:dashFlow 9s linear infinite"></path>
+<rect x="270" y="98" width="150" height="36" rx="12" fill="rgba(217,151,255,.08)" stroke="rgba(217,151,255,.35)"></rect>
+<text x="345" y="121" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#D997FF">OPENAI MODELS</text>
+<text x="345" y="160" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="2" fill="rgba(215,226,234,.36)">OR</text>
+<rect x="270" y="182" width="150" height="36" rx="12" fill="rgba(121,224,195,.08)" stroke="rgba(121,224,195,.35)"></rect>
+<text x="345" y="205" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8" letter-spacing="1.4" fill="#79E0C3">LOCAL OLLAMA</text>
+<path d="M270 116 C 240 116, 240 288, 178 288" fill="none" stroke="rgba(215,226,234,.16)" stroke-width="1"></path>
+<path d="M270 200 C 250 200, 250 288, 178 288" fill="none" stroke="rgba(215,226,234,.16)" stroke-width="1"></path>
+<text x="345" y="248" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.34)">MODEL ROUTING</text>
+<rect x="270" y="266" width="150" height="38" rx="12" fill="rgba(18,20,22,.7)" stroke="rgba(215,226,234,.12)"></rect>
+<text x="345" y="282" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.5)">PERSISTENT INDEX</text>
+<g fill="rgba(142,167,255,.55)"><rect x="292" y="290" width="16" height="5" rx="2"></rect><rect x="312" y="290" width="16" height="5" rx="2" opacity=".8"></rect><rect x="332" y="290" width="16" height="5" rx="2" opacity=".6"></rect><rect x="352" y="290" width="16" height="5" rx="2" opacity=".4"></rect><rect x="372" y="290" width="16" height="5" rx="2" opacity=".25"></rect></g>
+</g>
+</svg>
+</div>
+</article>
+</div>
+
+</div>
+</div>
+</section>
+
+<section data-screen-label="More Projects" style="background:#0C0C0C;padding:clamp(50px,7vw,90px) clamp(20px,5vw,40px) clamp(70px,9vw,120px)">
+<div style="width:min(1400px,100%);margin:0 auto">
+<h2 style="font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.86;font-size:clamp(2.4rem,7vw,96px);margin-bottom:clamp(28px,3.4vw,48px);background:linear-gradient(180deg,#5c616a 0%,#a9bcc9 55%,#e4eef4 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%">More Projects</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(14px,1.6vw,22px)">
+
+<article style="display:flex;flex-direction:column;gap:14px;padding:clamp(20px,2.2vw,30px);border-radius:30px;border:1px solid rgba(215,226,234,.14);background:#111315;transition:transform .45s cubic-bezier(.25,.1,.25,1),border-color .45s;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%" style-hover="transform:translateY(-6px);border-color:rgba(142,167,255,.4)">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.34)">06</span>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.16em;color:rgba(142,167,255,.7)">CONSENSUS + 2PC</span>
+</div>
+<div style="border-radius:18px;border:1px solid rgba(215,226,234,.1);background:#0C0E10;padding:14px;overflow:hidden">
+<svg viewBox="0 0 300 110" width="100%" style="display:block" role="img" aria-label="Diagram: two Paxos clusters coordinating a cross-shard transfer through two-phase commit.">
+<g stroke="rgba(142,167,255,.28)" stroke-width="1" fill="none"><path d="M40 34 L40 76 M40 34 L84 55 M40 76 L84 55"></path><path d="M216 34 L216 76 M216 34 L260 55 M216 76 L260 55"></path><path d="M84 55 L216 55" stroke-dasharray="4 5" style="animation:dashFlow 7s linear infinite"></path></g>
+<g fill="#0C0C0C" stroke="rgba(121,224,195,.55)" stroke-width="1.1"><circle cx="40" cy="34" r="7"></circle><circle cx="40" cy="76" r="7"></circle><circle cx="84" cy="55" r="8"></circle><circle cx="216" cy="55" r="8"></circle><circle cx="260" cy="34" r="7"></circle><circle cx="260" cy="76" r="7"></circle></g>
+<circle r="3" fill="#8EA7FF"><animateMotion dur="4s" repeatCount="indefinite" path="M84 55 L216 55"></animateMotion></circle>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(215,226,234,.4)" text-anchor="middle"><text x="62" y="102">CLUSTER A</text><text x="150" y="42">2PC</text><text x="238" y="102">CLUSTER B</text></g>
+</svg>
+</div>
+<h3 style="font-weight:700;letter-spacing:-.02em;line-height:1.1;font-size:clamp(1.15rem,1.7vw,1.5rem);color:#EEF6FA;text-wrap:balance">Distributed Banking System — Paxos and 2PC</h3>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">Sharded financial systems need consensus within each shard and atomic coordination when a transaction modifies accounts located in different clusters.</p>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">Built a configurable multi-cluster banking system in Go using Paxos for replica consensus, Two-Phase Commit for cross-shard transactions, SQLite persistence, client-level locking, and RPC communication.</p>
+<p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.55;font-size:.86rem;text-wrap:pretty;padding-left:12px;border-left:2px solid rgba(121,224,195,.5)">Supported consistent intra-shard and atomic cross-shard transfers, quorum-based operation during replica failures, rollback on aborted transactions, and replica recovery through committed-history synchronization.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Go</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Paxos</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Two-Phase Commit</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">RPC</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">SQLite</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Distributed Transactions</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Sharding</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Concurrency</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Fault Tolerance</span>
+</div>
+<a href="https://github.com/GSR2401/Distributed-Banking-System---Paxos-2PC-Implementation" target="_blank" rel="noopener noreferrer" aria-label="Distributed Banking System source code on GitHub" style="display:inline-flex;align-items:center;gap:8px;margin-top:auto;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid rgba(215,226,234,.2);color:#D7E2EA;font-weight:500;font-size:.8rem;align-self:flex-start;transition:border-color .3s" style-hover="border-color:rgba(121,224,195,.6)"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</article>
+
+<article style="display:flex;flex-direction:column;gap:14px;padding:clamp(20px,2.2vw,30px);border-radius:30px;border:1px solid rgba(215,226,234,.14);background:#111315;transition:transform .45s cubic-bezier(.25,.1,.25,1),border-color .45s;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%" style-hover="transform:translateY(-6px);border-color:rgba(217,151,255,.4)">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.34)">07</span>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.16em;color:rgba(217,151,255,.7)">BFT · VIEW CHANGE</span>
+</div>
+<div style="border-radius:18px;border:1px solid rgba(215,226,234,.1);background:#0C0E10;padding:14px;overflow:hidden">
+<svg viewBox="0 0 300 110" width="100%" style="display:block" role="img" aria-label="Diagram: seven PBFT replicas around a ring with a primary broadcasting to followers.">
+<circle cx="150" cy="55" r="40" fill="none" stroke="rgba(215,226,234,.1)"></circle>
+<g stroke="rgba(217,151,255,.28)" stroke-width=".9"><path d="M150 15 L188 40 M150 15 L184 84 M150 15 L116 84 M150 15 L112 40 M150 15 L150 95"></path></g>
+<g fill="#0C0C0C" stroke="rgba(215,226,234,.35)" stroke-width="1.1"><circle cx="188" cy="40" r="6"></circle><circle cx="184" cy="84" r="6"></circle><circle cx="150" cy="95" r="6"></circle><circle cx="116" cy="84" r="6"></circle><circle cx="112" cy="40" r="6"></circle><circle cx="196" cy="66" r="6"></circle></g>
+<circle cx="150" cy="15" r="8" fill="#0C0C0C" stroke="#D997FF" stroke-width="1.4"></circle>
+<circle cx="150" cy="15" r="12" fill="none" stroke="rgba(217,151,255,.4)" style="transform-origin:150px 15px;animation:ping 3.2s ease-out infinite"></circle>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(215,226,234,.4)" text-anchor="middle"><text x="150" y="108">7 REPLICAS · f = 2</text></g>
+</svg>
+</div>
+<h3 style="font-weight:700;letter-spacing:-.02em;line-height:1.1;font-size:clamp(1.15rem,1.7vw,1.5rem);color:#EEF6FA;text-wrap:balance">Linear PBFT Consensus</h3>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">Distributed replicas must agree on one transaction order even when some servers behave incorrectly or the current primary becomes unavailable.</p>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">Implemented a PBFT-based consensus system in Go with seven RPC-connected replicas, linear transaction ordering, RSA authentication, threshold signatures, an optimistic fast path, and automatic view changes.</p>
+<p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.55;font-size:.86rem;text-wrap:pretty;padding-left:12px;border-left:2px solid rgba(217,151,255,.5)">Enabled non-faulty replicas to execute transactions in the same sequence while tolerating Byzantine replicas and automatically replacing an unresponsive primary.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Go</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">PBFT</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Byzantine Fault Tolerance</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">RPC</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">RSA</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Threshold Signatures</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Shamir Secret Sharing</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">View Change</span>
+</div>
+<a href="https://github.com/GSR2401/Linear-Pbft-Consensus" target="_blank" rel="noopener noreferrer" aria-label="Linear PBFT Consensus source code on GitHub" style="display:inline-flex;align-items:center;gap:8px;margin-top:auto;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid rgba(215,226,234,.2);color:#D7E2EA;font-weight:500;font-size:.8rem;align-self:flex-start;transition:border-color .3s" style-hover="border-color:rgba(121,224,195,.6)"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</article>
+
+<article style="display:flex;flex-direction:column;gap:14px;padding:clamp(20px,2.2vw,30px);border-radius:30px;border:1px solid rgba(215,226,234,.14);background:#111315;transition:transform .45s cubic-bezier(.25,.1,.25,1),border-color .45s;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%" style-hover="transform:translateY(-6px);border-color:rgba(121,224,195,.4)">
+<div style="display:flex;align-items:center;justify-content:space-between">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.2em;color:rgba(215,226,234,.34)">08</span>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.16em;color:rgba(121,224,195,.7)">RAFT · SHARDED KV</span>
+</div>
+<div style="border-radius:18px;border:1px solid rgba(215,226,234,.1);background:#0C0E10;padding:14px;overflow:hidden">
+<svg viewBox="0 0 300 110" width="100%" style="display:block" role="img" aria-label="Diagram: a Raft leader replicating log entries to followers across shard groups.">
+<g fill="#79E0C3"><rect x="20" y="20" width="34" height="10" rx="3" style="animation:blink 3.6s ease-in-out infinite"></rect><rect x="60" y="20" width="34" height="10" rx="3" style="animation:blink 3.6s ease-in-out .3s infinite"></rect><rect x="100" y="20" width="34" height="10" rx="3" style="animation:blink 3.6s ease-in-out .6s infinite"></rect><rect x="140" y="20" width="34" height="10" rx="3" opacity=".55"></rect><rect x="180" y="20" width="34" height="10" rx="3" opacity=".3"></rect></g>
+<g fill="rgba(142,167,255,.45)"><rect x="20" y="36" width="34" height="10" rx="3"></rect><rect x="60" y="36" width="34" height="10" rx="3"></rect><rect x="100" y="36" width="34" height="10" rx="3" opacity=".7"></rect><rect x="140" y="36" width="34" height="10" rx="3" opacity=".35"></rect></g>
+<g fill="rgba(215,226,234,.2)"><rect x="20" y="52" width="34" height="10" rx="3"></rect><rect x="60" y="52" width="34" height="10" rx="3"></rect><rect x="100" y="52" width="34" height="10" rx="3" opacity=".7"></rect></g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(215,226,234,.4)"><text x="228" y="28">LEADER</text><text x="228" y="44">FOLLOWER</text><text x="228" y="60">FOLLOWER</text><text x="20" y="82">SNAPSHOT @ 1024</text><text x="20" y="96" fill="rgba(121,224,195,.7)">LINEARIZABLE</text></g>
+<rect x="150" y="74" width="130" height="24" rx="8" fill="rgba(121,224,195,.07)" stroke="rgba(121,224,195,.25)"></rect>
+<text x="215" y="90" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7" letter-spacing="1.2" fill="rgba(121,224,195,.75)">SHARDS REBALANCED</text>
+</svg>
+</div>
+<h3 style="font-weight:700;letter-spacing:-.02em;line-height:1.1;font-size:clamp(1.15rem,1.7vw,1.5rem);color:#EEF6FA;text-wrap:balance">Fault-Tolerant Raft Key-Value Store</h3>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">A distributed key-value service must remain consistent through leader failures, network partitions, server restarts, unreliable communication, and changing shard assignments.</p>
+<p style="color:rgba(215,226,234,.6);font-weight:300;line-height:1.55;font-size:.86rem;text-wrap:pretty">Built a concurrent distributed key-value store in Go using Raft leader election, replicated logs, persistent state, snapshots, log compaction, and dynamically rebalanced shards across replica groups.</p>
+<p style="color:rgba(215,226,234,.8);font-weight:400;line-height:1.55;font-size:.86rem;text-wrap:pretty;padding-left:12px;border-left:2px solid rgba(121,224,195,.5)">Passed the repository’s documented test suites covering elections, log agreement, partitions, unreliable networks, crashes, restarts, snapshots, concurrent clients, shard reconfiguration, and linearizability checks.</p>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+<span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Go</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Raft</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Distributed Key-Value Store</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Leader Election</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Log Replication</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Snapshots</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Sharding</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Linearizability</span><span style="padding:4px 10px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.58);font-size:.64rem">Concurrency</span>
+</div>
+<a href="https://github.com/GSR2401/FaultTolerant-raft-key-value-store" target="_blank" rel="noopener noreferrer" aria-label="Fault-Tolerant Raft Key-Value Store source code on GitHub" style="display:inline-flex;align-items:center;gap:8px;margin-top:auto;min-height:44px;padding:10px 18px;border-radius:999px;border:2px solid rgba(215,226,234,.2);color:#D7E2EA;font-weight:500;font-size:.8rem;align-self:flex-start;transition:border-color .3s" style-hover="border-color:rgba(121,224,195,.6)"><svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>GitHub</a>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="skills" data-screen-label="Skills" style="scroll-margin-top:70px;background:#ffffff;border-radius:clamp(40px,5vw,60px) clamp(40px,5vw,60px) 0 0;padding:clamp(70px,9vw,128px) clamp(20px,5vw,40px)">
+<div style="width:min(1240px,100%);margin:0 auto">
+<h2 style="color:#0C0C0C;font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-size:clamp(2.6rem,9vw,128px);margin-bottom:clamp(36px,4.6vw,64px);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%">Systems Toolkit</h2>
+<sc-for list="{{ skills }}" as="c" hint-placeholder-count="7">
+<article style="border-top:1px solid rgba(12,12,12,.15);padding:clamp(20px,2.6vw,34px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(16px,2.4vw,40px);align-items:start;transition:transform .4s cubic-bezier(.25,.1,.25,1)" style-hover="transform:translateX(6px)">
+<div style="display:flex;align-items:baseline;gap:clamp(12px,1.6vw,20px)">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(1.6rem,3.4vw,2.8rem);font-weight:700;color:rgba(12,12,12,.14);letter-spacing:-.02em">{{ c.i }}</span>
+<h3 style="color:#0C0C0C;font-weight:700;letter-spacing:-.02em;line-height:1.05;font-size:clamp(1.3rem,2.6vw,2.1rem);text-wrap:balance">{{ c.name }}</h3>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{ c.tags }}" as="t" hint-placeholder-count="8">
+<span style="padding:7px 14px;border-radius:999px;border:1px solid rgba(12,12,12,.15);color:rgba(12,12,12,.72);font-size:clamp(.72rem,.92vw,.84rem);font-weight:400;transition:background .25s,border-color .25s" style-hover="background:#0C0C0C;border-color:#0C0C0C;color:#F2F5F7">{{ t }}</span>
+</sc-for>
+</div>
+</article>
+</sc-for>
+<div style="border-top:1px solid rgba(12,12,12,.15)"></div>
+</div>
+</section>
+
+<section data-screen-label="Education" style="background:#0C0C0C;border-radius:clamp(40px,5vw,60px) clamp(40px,5vw,60px) 0 0;margin-top:clamp(-56px,-4vw,-40px);position:relative;z-index:10;padding:clamp(80px,10vw,140px) clamp(20px,5vw,40px) clamp(50px,6vw,80px)">
+<div style="width:min(1240px,100%);margin:0 auto;display:flex;flex-direction:column;gap:clamp(24px,3vw,40px)">
+<h2 style="font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-size:clamp(2.4rem,8vw,112px);background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%">Education &amp; Research</h2>
+
+<article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(20px,3vw,48px);padding:clamp(22px,2.6vw,36px);border-radius:32px;border:1px solid rgba(215,226,234,.14);background:#111315;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.2em;color:rgba(142,167,255,.75)">GRADUATE</span>
+<h3 style="font-weight:700;letter-spacing:-.025em;line-height:1.06;font-size:clamp(1.5rem,3vw,2.4rem);color:#EEF6FA;text-wrap:balance">Master of Science in Computer Science</h3>
+<p style="color:rgba(215,226,234,.72);font-weight:500;font-size:clamp(.9rem,1.1vw,1.05rem)">Stony Brook University</p>
+<p style="color:rgba(215,226,234,.46);font-weight:300;font-size:.86rem">Stony Brook, New York</p>
+<p style="margin-top:4px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(215,226,234,.42)">August 2024 – May 2026</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column;gap:9px">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Relevant coursework</p>
+<div style="display:flex;flex-wrap:wrap;gap:7px">
+<sc-for list="{{ msCourses }}" as="c" hint-placeholder-count="7">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.7rem">{{ c }}</span>
+</sc-for>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Academic roles</p>
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="padding-left:12px;border-left:1px solid rgba(142,167,255,.35)"><p style="color:rgba(215,226,234,.82);font-weight:500;font-size:.86rem">Research Assistant — Professor Robert Kelly</p><p style="color:rgba(215,226,234,.5);font-weight:300;font-size:.8rem">Supported CSE 416: Software Engineering.</p></div>
+<div style="padding-left:12px;border-left:1px solid rgba(142,167,255,.35)"><p style="color:rgba(215,226,234,.82);font-weight:500;font-size:.86rem">Teaching Assistant — Professor Anita Wasilewska</p><p style="color:rgba(215,226,234,.5);font-weight:300;font-size:.8rem">Supported CSE 581: Computer Science Fundamentals: Theory.</p></div>
+<div style="padding-left:12px;border-left:1px solid rgba(142,167,255,.35)"><p style="color:rgba(215,226,234,.82);font-weight:500;font-size:.86rem">Teaching Assistant — Professor Eleanor Morrison</p><p style="color:rgba(215,226,234,.5);font-weight:300;font-size:.8rem">Supported CSE 312: Legal, Social, and Ethical Issues in Information Systems.</p></div>
+</div>
+</div>
+</div>
+</article>
+
+<article style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(20px,3vw,48px);padding:clamp(22px,2.6vw,36px);border-radius:32px;border:1px solid rgba(215,226,234,.14);background:#111315;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.2em;color:rgba(121,224,195,.75)">UNDERGRADUATE</span>
+<h3 style="font-weight:700;letter-spacing:-.025em;line-height:1.06;font-size:clamp(1.5rem,3vw,2.4rem);color:#EEF6FA;text-wrap:balance">Bachelor of Technology in Computer Science and Engineering</h3>
+<p style="color:rgba(215,226,234,.72);font-weight:500;font-size:clamp(.9rem,1.1vw,1.05rem);text-wrap:pretty">VNR Vignana Jyothi Institute of Engineering and Technology, affiliated with JNTUH</p>
+<p style="color:rgba(215,226,234,.46);font-weight:300;font-size:.86rem">Hyderabad, India</p>
+<p style="margin-top:4px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(215,226,234,.42)">August 2020 – May 2024</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column;gap:9px">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Relevant coursework</p>
+<div style="display:flex;flex-wrap:wrap;gap:7px">
+<sc-for list="{{ btechCourses }}" as="c" hint-placeholder-count="10">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.62);font-size:.7rem">{{ c }}</span>
+</sc-for>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Academic roles</p>
+<div style="display:flex;flex-direction:column;gap:9px">
+<div style="padding-left:12px;border-left:1px solid rgba(121,224,195,.35)"><p style="color:rgba(215,226,234,.82);font-weight:500;font-size:.86rem">Research Assistant — Dr. Pasupuleti Venkata Siva Kumar</p><p style="color:rgba(215,226,234,.5);font-weight:300;font-size:.8rem">Conducted research related to Design and Analysis of Algorithms.</p></div>
+<div style="padding-left:12px;border-left:1px solid rgba(121,224,195,.35)"><p style="color:rgba(215,226,234,.82);font-weight:500;font-size:.86rem">Research Assistant — Dr. Malige Gangappa</p><p style="color:rgba(215,226,234,.5);font-weight:300;font-size:.8rem">Conducted research in deep learning, image processing, image restoration, AI-generated image recognition, and driver-distraction detection.</p></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.56rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Publications</p>
+<a href="https://www.jetir.org/view?paper=JETIR2312282" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:16px;border:1px solid rgba(215,226,234,.12);background:rgba(215,226,234,.03);transition:border-color .3s,transform .3s" style-hover="border-color:rgba(142,167,255,.45);transform:translateX(4px)">
+<span style="display:flex;flex-direction:column;gap:3px"><span style="color:#D7E2EA;font-weight:500;font-size:.86rem;line-height:1.4;text-wrap:pretty">Vehicle and Driver Based Distraction Detection Methods: An Implementation Review</span><span style="color:rgba(215,226,234,.45);font-weight:300;font-size:.76rem">Journal of Emerging Technologies and Innovative Research · December 2023</span></span>
+<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="#8EA7FF" stroke-width="1.7" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg>
+</a>
+<a href="https://www.ijfmr.com/research-paper.php?id=24054" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:16px;border:1px solid rgba(215,226,234,.12);background:rgba(215,226,234,.03);transition:border-color .3s,transform .3s" style-hover="border-color:rgba(142,167,255,.45);transform:translateX(4px)">
+<span style="display:flex;flex-direction:column;gap:3px"><span style="color:#D7E2EA;font-weight:500;font-size:.86rem;line-height:1.4;text-wrap:pretty">Reinforcing Visual Content Integrity through Image Restoration and AI Recognition</span><span style="color:rgba(215,226,234,.45);font-weight:300;font-size:.76rem">International Journal for Multidisciplinary Research · August 2024</span></span>
+<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="#8EA7FF" stroke-width="1.7" aria-hidden="true" style="flex:none;margin-top:4px"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section data-screen-label="Writing" style="background:#0C0C0C;padding:clamp(40px,5vw,70px) clamp(20px,5vw,40px) clamp(60px,8vw,100px)">
+<div style="width:min(1240px,100%);margin:0 auto;display:flex;flex-direction:column;gap:clamp(20px,2.6vw,34px)">
+<h2 style="font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-size:clamp(2.2rem,7vw,96px);background:linear-gradient(180deg,#5c616a 0%,#a9bcc9 55%,#e4eef4 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%">Technical Writing</h2>
+<a href="https://medium.com/p/03eb4f1657a7?postPublishedType=initial" target="_blank" rel="noopener noreferrer" aria-label="Read: Long-Running Agent Memory and Context Compaction" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(20px,3vw,44px);align-items:center;padding:clamp(22px,2.6vw,38px);border-radius:34px;border:1px solid rgba(215,226,234,.14);background:#111315;color:#D7E2EA;transition:border-color .4s,transform .4s cubic-bezier(.25,.1,.25,1);animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 22%" style-hover="border-color:rgba(142,167,255,.45);transform:translateY(-4px);color:#D7E2EA">
+<div style="display:flex;flex-direction:column;gap:14px">
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.58rem;letter-spacing:.2em;color:rgba(215,226,234,.36);text-transform:uppercase">Featured article</span>
+<h3 style="font-weight:700;letter-spacing:-.025em;line-height:1.08;font-size:clamp(1.4rem,3vw,2.4rem);color:#EEF6FA;text-wrap:balance">Long-Running Agent Memory and Context Compaction</h3>
+<div style="display:flex;flex-wrap:wrap;gap:7px">
+<span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">Long-running agents</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">Context compaction</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">Hierarchical memory</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">AI infrastructure</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">Retrieval</span><span style="padding:5px 11px;border-radius:999px;background:rgba(215,226,234,.06);border:1px solid rgba(215,226,234,.12);color:rgba(215,226,234,.6);font-size:.7rem">Distributed systems</span>
+</div>
+<span style="display:inline-flex;align-items:center;gap:8px;color:#8EA7FF;font-weight:500;font-size:.88rem">Read the article<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg></span>
+</div>
+<div style="border-radius:24px;border:1px solid rgba(215,226,234,.1);background:#0C0E10;padding:18px;overflow:hidden">
+<svg viewBox="-82 0 482 220" width="100%" style="display:block" role="img" aria-label="Abstract hierarchical memory tree compacting into summary nodes and a retrieval graph.">
+<g stroke="rgba(142,167,255,.28)" stroke-width="1" fill="none">
+<path d="M200 28 L108 76 M200 28 L292 76"></path>
+<path d="M108 76 L60 128 M108 76 L156 128 M292 76 L244 128 M292 76 L340 128"></path>
+<path d="M60 128 L40 180 M60 128 L84 180 M156 128 L136 180 M156 128 L180 180 M244 128 L224 180 M340 128 L316 180 M340 128 L364 180"></path>
+</g>
+<g fill="#0C0C0C" stroke="rgba(215,226,234,.3)" stroke-width="1"><circle cx="40" cy="180" r="5"></circle><circle cx="84" cy="180" r="5"></circle><circle cx="136" cy="180" r="5"></circle><circle cx="180" cy="180" r="5"></circle><circle cx="224" cy="180" r="5"></circle><circle cx="316" cy="180" r="5"></circle><circle cx="364" cy="180" r="5"></circle></g>
+<g fill="#0C0C0C" stroke="rgba(121,224,195,.5)" stroke-width="1.2"><circle cx="60" cy="128" r="7"></circle><circle cx="156" cy="128" r="7"></circle><circle cx="244" cy="128" r="7"></circle><circle cx="340" cy="128" r="7"></circle></g>
+<g fill="#0C0C0C" stroke="rgba(142,167,255,.6)" stroke-width="1.3"><circle cx="108" cy="76" r="9"></circle><circle cx="292" cy="76" r="9"></circle></g>
+<circle cx="200" cy="28" r="12" fill="#0C0C0C" stroke="#8EA7FF" stroke-width="1.6"></circle>
+<circle cx="200" cy="28" r="16" fill="none" stroke="rgba(142,167,255,.35)" style="transform-origin:200px 28px;animation:ping 3.6s ease-out infinite"></circle>
+<circle r="3.2" fill="#79E0C3"><animateMotion dur="5s" repeatCount="indefinite" path="M40 180 L60 128 L108 76 L200 28"></animateMotion></circle>
+<circle r="3.2" fill="#D997FF"><animateMotion dur="5s" begin="1.6s" repeatCount="indefinite" path="M364 180 L340 128 L292 76 L200 28"></animateMotion></circle>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="7.5" letter-spacing="1.4" fill="rgba(215,226,234,.36)"><text x="-78" y="184">RAW TURNS</text><text x="-78" y="132">SUMMARIES</text><text x="-78" y="32">ROOT CONTEXT</text></g>
+</svg>
+</div>
+</a>
+</div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="scroll-margin-top:70px;background:#0C0C0C;padding:clamp(70px,9vw,130px) clamp(20px,5vw,40px) clamp(50px,6vw,80px);position:relative;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(760px 460px at 78% 20%,rgba(142,167,255,.12),transparent 62%),radial-gradient(620px 420px at 10% 90%,rgba(121,224,195,.07),transparent 60%)"></div>
+<div style="position:relative;z-index:2;width:min(1240px,100%);margin:0 auto;display:flex;flex-direction:column;gap:clamp(26px,3.4vw,46px)">
+<h2 style="font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-size:clamp(2.6rem,9vw,132px);background:linear-gradient(180deg,#646973 0%,#bbccd7 55%,#eef6fa 100%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 24%;text-wrap:balance">Let’s Build Reliable Systems</h2>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end">
+<p style="max-width:640px;color:rgba(215,226,234,.6);font-weight:300;line-height:1.66;font-size:clamp(.9rem,1.15vw,1.1rem);text-wrap:pretty">I am interested in software engineering, AI infrastructure, LLM inference and serving, agent memory, distributed storage, backend systems, and research-oriented engineering opportunities.</p>
+<p style="text-transform:uppercase;letter-spacing:.2em;font-size:clamp(.58rem,.8vw,.72rem);color:rgba(215,226,234,.44);line-height:1.8">Sunnyvale, California<br>United States</p>
+</div>
+
+<div style="display:flex;flex-direction:column;border-top:1px solid rgba(215,226,234,.14)">
+<a href="mailto:shreyasreddy.gaddampally@gmail.com" aria-label="Email Shreyas Reddy Gaddampally" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid rgba(215,226,234,.14);color:#D7E2EA;transition:transform .35s cubic-bezier(.25,.1,.25,1),color .35s" style-hover="transform:translateX(14px);color:#79E0C3">
+<span style="display:flex;align-items:center;gap:clamp(14px,2vw,26px);min-width:0">
+<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;opacity:.7"><rect x="2" y="4" width="20" height="16" rx="3"></rect><path d="M3 7l9 6 9-6"></path></svg>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(215,226,234,.4);min-width:76px">Email</span>
+<span style="font-weight:500;letter-spacing:-.02em;font-size:clamp(1rem,2.4vw,1.9rem);word-break:break-word">shreyasreddy.gaddampally@gmail.com</span>
+</span>
+<svg viewBox="0 0 16 16" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;opacity:.6"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg>
+</a>
+<a href="https://www.linkedin.com/in/shreyasreddy-gaddampally" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid rgba(215,226,234,.14);color:#D7E2EA;transition:transform .35s cubic-bezier(.25,.1,.25,1),color .35s" style-hover="transform:translateX(14px);color:#79E0C3">
+<span style="display:flex;align-items:center;gap:clamp(14px,2vw,26px);min-width:0">
+<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" style="flex:none;opacity:.7"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C21.4 8.75 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2.05-3.3-2.05 0-2.37 1.57-2.37 3.2V21h-4V9Z"></path></svg>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(215,226,234,.4);min-width:76px">LinkedIn</span>
+<span style="font-weight:500;letter-spacing:-.02em;font-size:clamp(1rem,2.4vw,1.9rem);word-break:break-word">shreyasreddy-gaddampally</span>
+</span>
+<svg viewBox="0 0 16 16" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;opacity:.6"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg>
+</a>
+<a href="https://github.com/GSR2401" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:clamp(18px,2.4vw,30px) 0;border-bottom:1px solid rgba(215,226,234,.14);color:#D7E2EA;transition:transform .35s cubic-bezier(.25,.1,.25,1),color .35s" style-hover="transform:translateX(14px);color:#79E0C3">
+<span style="display:flex;align-items:center;gap:clamp(14px,2vw,26px);min-width:0">
+<svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true" style="flex:none;opacity:.7"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>
+<span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(215,226,234,.4);min-width:76px">GitHub</span>
+<span style="font-weight:500;letter-spacing:-.02em;font-size:clamp(1rem,2.4vw,1.9rem);word-break:break-word">GSR2401</span>
+</span>
+<svg viewBox="0 0 16 16" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;opacity:.6"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg>
+</a>
+</div>
+
+<a href="mailto:shreyasreddy.gaddampally@gmail.com" style="align-self:flex-start;display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:18px 40px;border-radius:999px;color:#F2F5F7;font-weight:600;letter-spacing:.03em;font-size:clamp(1rem,1.4vw,1.25rem);background:linear-gradient(123deg,#142541 7%,#485cc7 38%,#6557b8 70%,#157d72 100%);box-shadow:0 4px 18px rgba(72,92,199,.26),4px 4px 14px rgba(121,224,195,.14) inset;transition:transform .3s cubic-bezier(.25,.1,.25,1),box-shadow .3s" style-hover="transform:translateY(-3px);box-shadow:0 14px 34px rgba(72,92,199,.42),4px 4px 14px rgba(121,224,195,.2) inset">Contact Me<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12L12 4"></path><path d="M6 4h6v6"></path></svg></a>
+</div>
+</section>
+
+<footer style="background:#0C0C0C;border-top:1px solid rgba(215,226,234,.12);padding:clamp(36px,5vw,64px) clamp(20px,5vw,40px)">
+<div style="width:min(1240px,100%);margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px">
+<div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+<p style="font-weight:800;text-transform:uppercase;letter-spacing:-.02em;line-height:1;font-size:clamp(1.2rem,3.4vw,2.4rem);color:#D7E2EA;text-wrap:balance">Shreyas Reddy Gaddampally</p>
+<p style="text-transform:uppercase;letter-spacing:.22em;font-size:clamp(.56rem,.85vw,.74rem);color:{{ accent }};font-weight:500">AI · Backend · Distributed Systems</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start">
+<p style="color:rgba(215,226,234,.42);font-weight:300;font-size:.78rem;text-wrap:pretty;max-width:420px">Designed and built with React, TypeScript, Tailwind CSS, and Framer Motion.</p>
+<p style="color:rgba(215,226,234,.34);font-weight:300;font-size:.78rem">© 2026 Shreyas Reddy Gaddampally</p>
+</div>
+<a href="#top" aria-label="Back to top" style="display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:12px 20px;border-radius:999px;border:1px solid rgba(215,226,234,.2);color:#D7E2EA;font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:500;transition:border-color .3s,transform .3s" style-hover="border-color:rgba(121,224,195,.6);transform:translateY(-3px)">Back to top<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 13V3"></path><path d="M3.5 7.5L8 3l4.5 4.5"></path></svg></a>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#79E0C3&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#79E0C3&quot;,&quot;#8EA7FF&quot;,&quot;#D997FF&quot;],&quot;section&quot;:&quot;Theme&quot;},&quot;showHeroMetrics&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Hero&quot;},&quot;tilt&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:9,&quot;min&quot;:0,&quot;max&quot;:16,&quot;step&quot;:1,&quot;unit&quot;:&quot;°&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Motion&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.magnetRef = React.createRef();
+    this.state = { open: [true, false, false, false] };
+  }
+  toggleExp(i) {
+    this.setState(s => {
+      const open = s.open.slice();
+      open[i] = !open[i];
+      return { open: open };
+    });
+  }
+  componentDidMount() {
+    this.onMove = (e) => {
+      const el = this.magnetRef.current;
+      if (!el) return;
+      if (window.matchMedia('(hover: none)').matches) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = el.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width / 2);
+      const dy = e.clientY - (r.top + r.height / 2);
+      const pad = 150;
+      const inside = Math.abs(dx) < r.width / 2 + pad && Math.abs(dy) < r.height / 2 + pad;
+      if (inside) {
+        el.style.transition = 'transform 0.3s ease-out';
+        el.style.transform = 'translate3d(' + (dx / 4) + 'px,' + (dy / 4) + 'px,0)';
+      } else if (el.style.transform && el.style.transform !== 'translate3d(0px,0px,0)') {
+        el.style.transition = 'transform 0.6s ease-in-out';
+        el.style.transform = 'translate3d(0px,0px,0)';
+      }
+    };
+    window.addEventListener('pointermove', this.onMove, { passive: true });
+  }
+  componentWillUnmount() {
+    window.removeEventListener('pointermove', this.onMove);
+  }
+  tiles(names, color) {
+    const kinds = ['dots', 'bars', 'ring', 'flow'];
+    return names.map((n, i) => {
+      const k = kinds[i % 4];
+      return {
+        n: n,
+        c: color,
+        i: String(i + 1).padStart(2, '0'),
+        dots: k === 'dots', bars: k === 'bars', ring: k === 'ring', flow: k === 'flow'
+      };
+    });
+  }
+  renderVals() {
+    const accent = this.props.accent || '#79E0C3';
+    const tilt = this.props.tilt == null ? 9 : this.props.tilt;
+    const r1 = this.tiles(['AI Infrastructure', 'Retrieval-Augmented Generation', 'LLM Inference', 'Vector Search', 'Agent Memory', 'Multimodal AI', 'Production Observability', 'Cloud Infrastructure', 'Backend Systems', 'Semantic Retrieval', 'Model Evaluation'], '#8EA7FF');
+    const r2 = this.tiles(['Paxos', 'PBFT', 'Raft', 'Two-Phase Commit', 'Sharding', 'Replication', 'Leader Election', 'Write-Ahead Logging', 'Linearizability', 'Fault Tolerance', 'Distributed Transactions'], '#79E0C3');
+    const skills = [
+      { i: '01', name: 'Languages', tags: ['Go', 'Python', 'Java', 'Kotlin', 'C++', 'JavaScript', 'TypeScript', 'SQL'] },
+      { i: '02', name: 'AI and Agents', tags: ['Retrieval-Augmented Generation', 'LLM APIs', 'Local LLMs', 'Multimodal AI', 'Embeddings', 'Semantic Search', 'Vector Databases', 'LlamaIndex', 'Ollama', 'FAISS', 'ChromaDB', 'SentenceTransformers', 'BLIP', 'Whisper', 'PyTorch', 'TensorFlow', 'OpenCV', 'YOLOv8'] },
+      { i: '03', name: 'Distributed Systems', tags: ['Paxos', 'PBFT', 'Raft', 'Two-Phase Commit', 'Consensus', 'Replication', 'Sharding', 'Leader Election', 'Write-Ahead Logging', 'Checkpointing', 'Fault Tolerance', 'Concurrency', 'Linearizability'] },
+      { i: '04', name: 'Backend and Data', tags: ['Spring Boot', 'FastAPI', 'Flask', 'Django', 'Node.js', 'REST APIs', 'GraphQL', 'gRPC', 'RPC', 'PostgreSQL', 'MySQL', 'SQLite', 'MongoDB', 'DynamoDB', 'Redis', 'Cassandra'] },
+      { i: '05', name: 'Frontend', tags: ['React', 'Streamlit', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'Interactive Data Visualization'] },
+      { i: '06', name: 'Cloud and Infrastructure', tags: ['AWS EC2', 'AWS Lambda', 'Amazon S3', 'Amazon Bedrock', 'Amazon S3 Vectors', 'CloudWatch', 'Docker', 'Kubernetes', 'GitHub Actions', 'CI/CD', 'Linux'] },
+      { i: '07', name: 'Observability and Testing', tags: ['Prometheus', 'Grafana', 'CloudWatch Metrics', 'Structured Logging', 'Alerting', 'Latency Percentiles', 'Automated Testing', 'Regression Testing'] }
+    ];
+    const open = this.state.open;
+    const rot = i => (open[i] ? 'rotate(180deg)' : 'rotate(0deg)');
+    return {
+      e1Open: open[0], e2Open: open[1], e3Open: open[2], e4Open: open[3],
+      r1: rot(0), r2: rot(1), r3: rot(2), r4: rot(3),
+      t1: () => this.toggleExp(0), t2: () => this.toggleExp(1), t3: () => this.toggleExp(2), t4: () => this.toggleExp(3),
+      magnetRef: this.magnetRef,
+      accent: accent,
+      showHeroMetrics: this.props.showHeroMetrics !== false,
+      heroTilt: 'perspective(1100px) rotateX(' + (tilt * 0.62).toFixed(2) + 'deg) rotateY(-' + (tilt * 0.5).toFixed(2) + 'deg)',
+      mq1: r1.concat(r1),
+      mq2: r2.concat(r2),
+      skills: skills,
+      msCourses: ['Distributed Systems', 'Theory of Databases', 'Machine Learning', 'Artificial Intelligence', 'Computer Vision', 'Data Visualization', 'Operating Systems'],
+      btechCourses: ['Programming Through C', 'Data Structures', 'Object-Oriented Programming Through C++', 'Software Engineering', 'Design and Analysis of Algorithms', 'Database Management Systems', 'Java Programming', 'Compiler Design', 'Operating Systems', 'Computer Networks', 'Data Mining', 'Artificial Intelligence', 'Linux Programming', 'Machine Learning', 'Web Technologies', 'Internet of Things']
+    };
+  }
+}
+</script>
+</body>
+</html>
