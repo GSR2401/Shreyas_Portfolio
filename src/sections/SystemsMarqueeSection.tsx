@@ -4,12 +4,12 @@ import type { AdditionalProject, Project } from '../data/portfolio';
 import { additionalProjects, featuredProjects } from '../data/portfolio';
 import SystemDiagram from '../components/SystemDiagram';
 import MoreProjectDiagram from '../components/MoreProjectDiagram';
-import aboutImg from '../data/pictures/About.jpg';
-import experienceImg from '../data/pictures/work-experience.png';
-import projectsImg from '../data/pictures/project.jpeg';
-import skillsImg from '../data/pictures/skills.png';
-import writingImg from '../data/pictures/blog.jpeg';
-import contactImg from '../data/pictures/contact.jpeg';
+import aboutImg from '../data/Pictures/About.jpg';
+import experienceImg from '../data/Pictures/work-experience.png';
+import projectsImg from '../data/Pictures/project.jpeg';
+import skillsImg from '../data/Pictures/skills.png';
+import writingImg from '../data/Pictures/blog.jpeg';
+import contactImg from '../data/Pictures/contact.jpeg';
 
 const ROW_COLOR = { section: '#8EA7FF', project: '#79E0C3' };
 
@@ -20,7 +20,7 @@ interface SectionTileConfig {
 }
 
 // NOTE: these 6 images are placeholders (generic stock/clip-art the user
-// dropped into src/data/pictures) — swap for real, rights-cleared assets
+// dropped into src/data/Pictures) — swap for real, rights-cleared assets
 // before this site goes live. `skills.png` in particular carries a visible
 // third-party "Warehouse" logo/watermark and must not ship publicly as-is.
 const SECTION_TILES: SectionTileConfig[] = [
